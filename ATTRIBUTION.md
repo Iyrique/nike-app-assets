@@ -1,0 +1,58 @@
+# Photo credits and licenses
+
+All images come from Wikimedia Commons. Each source page and license is linked below.
+The repository copies were resized to a maximum side of 1200 px, converted to WebP
+at quality 82, and stripped of EXIF metadata. These changes are indicated here for
+licenses requiring attribution. The photographs retain their own licenses; see each
+file's source page for any additional notices.
+
+| Asset | Author | Photograph and source page | License |
+| --- | --- | --- | --- |
+| `running-01` | Katie Chan | [2017 London Marathon - Javier Guerra.jpg](<https://commons.wikimedia.org/wiki/File:2017_London_Marathon_-_Javier_Guerra.jpg>) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| `running-02` | Romanterik | [Tomas Petrecek - Running - Jeseniky mountains 2017.jpg](<https://commons.wikimedia.org/wiki/File:Tomas_Petrecek_-_Running_-_Jeseniky_mountains_2017.jpg>) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| `running-03` | Chris Hunkeler from Carlsbad, California, USA | [Minimalist Running (27522252312).jpg](<https://commons.wikimedia.org/wiki/File:Minimalist_Running_(27522252312).jpg>) | [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0>) |
+| `running-04` | Braden Collum bradencollum | [Relay runner (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Relay_runner_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `running-05` | Chris Hunkeler from Carlsbad, California, USA | [The Man in the Orange Shoes (7123721879).jpg](<https://commons.wikimedia.org/wiki/File:The_Man_in_the_Orange_Shoes_(7123721879).jpg>) | [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0>) |
+| `running-06` | William Warby from London, England | [Heat 1 of the Womens 100m Semi-Final.jpg](<https://commons.wikimedia.org/wiki/File:Heat_1_of_the_Womens_100m_Semi-Final.jpg>) | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) |
+| `running-07` | Alex wong killerfvith | [Running along the beach (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Running_along_the_beach_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `running-08` | William Stitt willpower | [The Runner (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:The_Runner_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `running-09` | Jenny Hill jennyhill | [Runner in Stainburn Forest (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Runner_in_Stainburn_Forest_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `running-10` | Jacob Miller kineticbear | [Runner on the Beach (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Runner_on_the_Beach_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `basketball-01` | University of Texas at Arlington News Service Photograph Collection | [Basketball game action with University of Texas at Arlington's Freewheelers wheelchair basketball (10008526).jpg](<https://commons.wikimedia.org/wiki/File:Basketball_game_action_with_University_of_Texas_at_Arlington%27s_Freewheelers_wheelchair_basketball_(10008526).jpg>) | [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0>) |
+| `basketball-02` | William Stitt willpower | [Nothing But Net (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Nothing_But_Net_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `basketball-03` | Steffen Prößdorf | [Basketball, 1. Damen-Basketball-Bundesliga, ChemCats Chemnitz LR10 by Stepro IMG 7684.jpg](<https://commons.wikimedia.org/wiki/File:Basketball,_1._Damen-Basketball-Bundesliga,_ChemCats_Chemnitz_LR10_by_Stepro_IMG_7684.jpg>) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| `basketball-04` | Mark Schierbecker | [Bri Kulas dribbles vs. Texas A&M (cropped).jpg](<https://commons.wikimedia.org/wiki/File:Bri_Kulas_dribbles_vs._Texas_A%26M_(cropped).jpg>) | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) |
+| `basketball-05` | JMRosenfeld | [UCLA Basketball Woman Drive.jpg](<https://commons.wikimedia.org/wiki/File:UCLA_Basketball_Woman_Drive.jpg>) | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) |
+| `basketball-06` | Filip Mroz mroz | [Basketball (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Basketball_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `basketball-07` | Audi Nissen audin | [Womens wheelchair basketball (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Womens_wheelchair_basketball_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `basketball-08` | Tamarcus Brown tamarcusbrown | [Tamarcus Brown 2016-11-04 (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Tamarcus_Brown_2016-11-04_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `training-01` | Shixart1985 | [Gym workout session focusing on strength training with a female athlete using gym equipment in a fitness studio.jpg](<https://commons.wikimedia.org/wiki/File:Gym_workout_session_focusing_on_strength_training_with_a_female_athlete_using_gym_equipment_in_a_fitness_studio.jpg>) | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) |
+| `training-02` | Shixart1985 | [Strong woman performs shoulder press exercise in fitness gym during afternoon workout session.jpg](<https://commons.wikimedia.org/wiki/File:Strong_woman_performs_shoulder_press_exercise_in_fitness_gym_during_afternoon_workout_session.jpg>) | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) |
+| `training-03` | Nenad Stojkovic | [Attractive sporty woman doing overhead press in gym with barbell.jpg](<https://commons.wikimedia.org/wiki/File:Attractive_sporty_woman_doing_overhead_press_in_gym_with_barbell.jpg>) | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) |
+| `training-04` | Hamidreza.rz | [Hamid-reza-rezaei-weightlifting.jpg](<https://commons.wikimedia.org/wiki/File:Hamid-reza-rezaei-weightlifting.jpg>) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| `training-05` | Shixart1985 | [Woman exercising with resistance band in a gym setting.jpg](<https://commons.wikimedia.org/wiki/File:Woman_exercising_with_resistance_band_in_a_gym_setting.jpg>) | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) |
+| `training-06` | Rafaelqcn | [Kettlebell workout.jpg](<https://commons.wikimedia.org/wiki/File:Kettlebell_workout.jpg>) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| `training-07` | Keit Trysh tryshphoto | [Dubai workout (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Dubai_workout_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `training-08` | Johann Walter Bantz 1walter2 | [La Boxe, Boxing Beats, Aubervilliers, France (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:La_Boxe,_Boxing_Beats,_Aubervilliers,_France_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `training-09` | Matheus Ferrero matheusferrero | [Confident Boxer (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Confident_Boxer_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `training-10` | Asa Rodger asarodger | [Muay Thai Boxer (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Muay_Thai_Boxer_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sneakers-01` | Petar Milošević | [Brooks Ghost 14 GTX.jpg](<https://commons.wikimedia.org/wiki/File:Brooks_Ghost_14_GTX.jpg>) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) |
+| `sneakers-02` | Hermes Rivera hermez777 | [Nike ready to ball (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Nike_ready_to_ball_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sneakers-03` | Ayo Ogunseinde armedshutter | [Houston sneakers (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Houston_sneakers_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sneakers-04` | Hunter Johnson hjohnson02 | [Guy running in sneakers (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Guy_running_in_sneakers_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sneakers-05` | Tom Sodoge tomsdg | [Sneakers on black cubes (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Sneakers_on_black_cubes_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sneakers-06` | Daniel Chen d_che | [Daniel Chen 2017 (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Daniel_Chen_2017_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sneakers-07` | Eddy Lackmann eddyray | [Kiel, Germany (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Kiel,_Germany_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sneakers-08` | Tom Sodoge tomsdg | [Mens red Nike shoes (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Mens_red_Nike_shoes_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sports-lifestyle-01` | RuinDig/Yuki Uchida | [Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17 00043.jpg](<https://commons.wikimedia.org/wiki/File:Skateboarding-Street-World-Championship-Tokyo-Japan-2023-12-17_00043.jpg>) | [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0>) |
+| `sports-lifestyle-02` | Andrea Junqueira musiua | [Person doing skateboard trick (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Person_doing_skateboard_trick_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sports-lifestyle-03` | Brooke Cagle brookecagle | [Skater carrying skateboard (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Skater_carrying_skateboard_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sports-lifestyle-04` | paolo candelo paolocandelo | [Men cycling in Turin city (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Men_cycling_in_Turin_city_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sports-lifestyle-05` | Clem Onojeghuo clemono2 | [Lady on a bike (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Lady_on_a_bike_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sports-lifestyle-06` | Mohamed Nohassi coopery | [Surfing trickster (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Surfing_trickster_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sports-lifestyle-07` | Austin Neill arstyy | [Surfer surfing the wave (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Surfer_surfing_the_wave_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+| `sports-lifestyle-08` | shane becker imshanebecker | [Surfer's legs (Unsplash).jpg](<https://commons.wikimedia.org/wiki/File:Surfer%27s_legs_(Unsplash).jpg>) | [CC0](<https://creativecommons.org/publicdomain/zero/1.0/deed.en>) |
+
+CC BY and CC BY-SA images require credit and a license link when reused.
+CC BY-SA adaptations must be shared under the applicable ShareAlike terms.
+CC0 files do not require attribution, but their provenance is listed for clarity.

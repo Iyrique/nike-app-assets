@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "collection": "personalization",
+  "layout": "mosaic",
+  "images": [
+    {
+      "id": "running-01",
+      "path": "images/personalization/running-01.webp",
+      "category": "running",
+      "tile": "large",
+      "position": 0,
+      "aspectRatio": 0.666667
+    },
+    {
+      "id": "training-01",
+      "path": "images/personalization/training-01.webp",
+      "category": "training",
+      "tile": "small",
+      "position": 1,
+      "aspectRatio": 0.6675
+    },
+    {
+      "id": "basketball-01",
+      "path": "images/personalization/basketball-01.webp",
+      "category": "basketball",
+      "tile": "medium",
+      "position": 2,
+      "aspectRatio": 0.684167
+    },
+    {
+      "id": "sneakers-01",
+      "path": "images/personalization/sneakers-01.webp",
+      "category": "sneakers",
+      "tile": "small",
+      "position": 3,
+      "aspectRatio": 1.234568
+    },
+    {
+      "id": "sports-lifestyle-01",
+      "path": "images/personalization/sports-lifestyle-01.webp",
+      "category": "sports-lifestyle",
+      "tile": "medium",
+      "position": 4,
+      "aspectRatio": 1.333333
+    },
+    {
+      "id": "running-02",
+      "path": "images/personalization/running-02.webp",
+      "category": "running",
+      "tile": "large",
+      "position": 5,
+      "aspectRatio": 1.498127
+    },
+    {
+      "id": "training-02",
+      "path": "images/personalization/training-02.webp",
+      "category": "training",
+      "tile": "small",
+      "position": 6,
+      "aspectRatio": 0.6675
+    },
+    {
+      "id": "basketball-02",
+      "path": "images/personalization/basketball-02.webp",
+      "category": "basketball",
+      "tile": "medium",
+      "position": 7,
+      "aspectRatio": 0.666667
+    },
+    {
+      "id": "sneakers-02",
+      "path": "images/personalization/sneakers-02.webp",
+      "category": "sneakers",
+      "tile": "small",
+      "position": 8,
+      "aspectRatio": 1.626016
+    },
+    {
+      "id": "sports-lifestyle-02",
+      "path": "images/personalization/sports-lifestyle-02.webp",
+      "category": "sports-lifestyle",
+      "tile": "large",
+      "position": 9,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "running-03",
+      "path": "images/personalization/running-03.webp",
+      "category": "running",
+      "tile": "medium",
+      "position": 10,
+      "aspectRatio": 0.666667
+    },
+    {
+      "id": "training-03",
+      "path": "images/personalization/training-03.webp",
+      "category": "training",
+      "tile": "large",
+      "position": 11,
+      "aspectRatio": 0.6675
+    },
+    {
+      "id": "basketball-03",
+      "path": "images/personalization/basketball-03.webp",
+      "category": "basketball",
+      "tile": "small",
+      "position": 12,
+      "aspectRatio": 0.666667
+    },
+    {
+      "id": "sneakers-03",
+      "path": "images/personalization/sneakers-03.webp",
+      "category": "sneakers",
+      "tile": "medium",
+      "position": 13,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "sports-lifestyle-03",
+      "path": "images/personalization/sports-lifestyle-03.webp",
+      "category": "sports-lifestyle",
+      "tile": "small",
+      "position": 14,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "running-04",
+      "path": "images/personalization/running-04.webp",
+      "category": "running",
+      "tile": "medium",
+      "position": 15,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "training-04",
+      "path": "images/personalization/training-04.webp",
+      "category": "training",
+      "tile": "large",
+      "position": 16,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "basketball-04",
+      "path": "images/personalization/basketball-04.webp",
+      "category": "basketball",
+      "tile": "small",
+      "position": 17,
+      "aspectRatio": 0.600833
+    },
+    {
+      "id": "sneakers-04",
+      "path": "images/personalization/sneakers-04.webp",
+      "category": "sneakers",
+      "tile": "medium",
+      "position": 18,
+      "aspectRatio": 1.509434
+    },
+    {
+      "id": "sports-lifestyle-04",
+      "path": "images/personalization/sports-lifestyle-04.webp",
+      "category": "sports-lifestyle",
+      "tile": "small",
+      "position": 19,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "running-05",
+      "path": "images/personalization/running-05.webp",
+      "category": "running",
+      "tile": "large",
+      "position": 20,
+      "aspectRatio": 0.665
+    },
+    {
+      "id": "training-05",
+      "path": "images/personalization/training-05.webp",
+      "category": "training",
+      "tile": "medium",
+      "position": 21,
+      "aspectRatio": 0.6675
+    },
+    {
+      "id": "basketball-05",
+      "path": "images/personalization/basketball-05.webp",
+      "category": "basketball",
+      "tile": "large",
+      "position": 22,
+      "aspectRatio": 1.392111
+    },
+    {
+      "id": "sneakers-05",
+      "path": "images/personalization/sneakers-05.webp",
+      "category": "sneakers",
+      "tile": "small",
+      "position": 23,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "sports-lifestyle-05",
+      "path": "images/personalization/sports-lifestyle-05.webp",
+      "category": "sports-lifestyle",
+      "tile": "medium",
+      "position": 24,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "running-06",
+      "path": "images/personalization/running-06.webp",
+      "category": "running",
+      "tile": "small",
+      "position": 25,
+      "aspectRatio": 1.333333
+    },
+    {
+      "id": "training-06",
+      "path": "images/personalization/training-06.webp",
+      "category": "training",
+      "tile": "medium",
+      "position": 26,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "basketball-06",
+      "path": "images/personalization/basketball-06.webp",
+      "category": "basketball",
+      "tile": "medium",
+      "position": 27,
+      "aspectRatio": 1.777778
+    },
+    {
+      "id": "sneakers-06",
+      "path": "images/personalization/sneakers-06.webp",
+      "category": "sneakers",
+      "tile": "small",
+      "position": 28,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "sports-lifestyle-06",
+      "path": "images/personalization/sports-lifestyle-06.webp",
+      "category": "sports-lifestyle",
+      "tile": "medium",
+      "position": 29,
+      "aspectRatio": 1.630435
+    },
+    {
+      "id": "running-07",
+      "path": "images/personalization/running-07.webp",
+      "category": "running",
+      "tile": "small",
+      "position": 30,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "training-07",
+      "path": "images/personalization/training-07.webp",
+      "category": "training",
+      "tile": "large",
+      "position": 31,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "basketball-07",
+      "path": "images/personalization/basketball-07.webp",
+      "category": "basketball",
+      "tile": "medium",
+      "position": 32,
+      "aspectRatio": 1.25
+    },
+    {
+      "id": "sneakers-07",
+      "path": "images/personalization/sneakers-07.webp",
+      "category": "sneakers",
+      "tile": "large",
+      "position": 33,
+      "aspectRatio": 1.501877
+    },
+    {
+      "id": "sports-lifestyle-07",
+      "path": "images/personalization/sports-lifestyle-07.webp",
+      "category": "sports-lifestyle",
+      "tile": "small",
+      "position": 34,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "running-08",
+      "path": "images/personalization/running-08.webp",
+      "category": "running",
+      "tile": "medium",
+      "position": 35,
+      "aspectRatio": 0.666667
+    },
+    {
+      "id": "training-08",
+      "path": "images/personalization/training-08.webp",
+      "category": "training",
+      "tile": "small",
+      "position": 36,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "basketball-08",
+      "path": "images/personalization/basketball-08.webp",
+      "category": "basketball",
+      "tile": "medium",
+      "position": 37,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "sneakers-08",
+      "path": "images/personalization/sneakers-08.webp",
+      "category": "sneakers",
+      "tile": "large",
+      "position": 38,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "sports-lifestyle-08",
+      "path": "images/personalization/sports-lifestyle-08.webp",
+      "category": "sports-lifestyle",
+      "tile": "small",
+      "position": 39,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "running-09",
+      "path": "images/personalization/running-09.webp",
+      "category": "running",
+      "tile": "medium",
+      "position": 40,
+      "aspectRatio": 1.501877
+    },
+    {
+      "id": "training-09",
+      "path": "images/personalization/training-09.webp",
+      "category": "training",
+      "tile": "small",
+      "position": 41,
+      "aspectRatio": 1.5
+    },
+    {
+      "id": "running-10",
+      "path": "images/personalization/running-10.webp",
+      "category": "running",
+      "tile": "large",
+      "position": 42,
+      "aspectRatio": 0.666667
+    },
+    {
+      "id": "training-10",
+      "path": "images/personalization/training-10.webp",
+      "category": "training",
+      "tile": "medium",
+      "position": 43,
+      "aspectRatio": 1.560468
+    }
+  ]
+}

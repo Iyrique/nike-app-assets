@@ -1,0 +1,8 @@
+.cache/
+.venv/
+__pycache__/
+*.py[cod]
+*.part
+*.tmp
+*.tmp.webp
+.DS_Store
