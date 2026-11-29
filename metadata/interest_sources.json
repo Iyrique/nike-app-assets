@@ -1,0 +1,571 @@
+{
+  "version": 1,
+  "collection": "interests",
+  "images": [
+    {
+      "id": "air-max",
+      "name": "Air Max",
+      "imagePath": "images/interests/air-max.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Air_Max_Dn_01.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nike_Air_Max_Dn_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nike_Air_Max_Dn_01.jpg/960px-Nike_Air_Max_Dn_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Pangalau",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "representation": "exact",
+      "representationNote": "Photograph of a Nike Air Max Dn shoe model.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "baseball",
+      "name": "Baseball",
+      "imagePath": "images/interests/baseball.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Up_Batter_Batter_(1279942222).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Up_Batter_Batter_%281279942222%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Up_Batter_Batter_%281279942222%29.jpg/960px-Up_Batter_Batter_%281279942222%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Counselman Collection on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "representation": "exact",
+      "representationNote": "Baseball batter at home plate.",
+      "processing": {
+        "cropFocus": [
+          0.67,
+          0.5
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball",
+      "imagePath": "images/interests/basketball.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:UCLA_Basketball_Woman_Drive.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/UCLA_Basketball_Woman_Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/UCLA_Basketball_Woman_Drive.jpg/1280px-UCLA_Basketball_Woman_Drive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "JMRosenfeld",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "representation": "exact",
+      "representationNote": "Basketball player driving with the ball.",
+      "processing": {
+        "cropFocus": [
+          0.6,
+          0.55
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/basketball-05.webp"
+      }
+    },
+    {
+      "id": "big-and-tall",
+      "name": "Big & Tall",
+      "imagePath": "images/interests/big-and-tall.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ryan_Crouser_(USA)_2019.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Ryan_Crouser_%28USA%29_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ryan_Crouser_%28USA%29_2019.jpg/960px-Ryan_Crouser_%28USA%29_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "jenaragon94",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "representation": "neutral",
+      "representationNote": "Large-framed shot put athlete in competition apparel; thematic representation of extended sizing, not a Nike Big & Tall product.",
+      "processing": {
+        "cropFocus": [
+          0.52,
+          0.48
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "cross-training",
+      "name": "Cross-Training",
+      "imagePath": "images/interests/cross-training.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Young_attractive_man_practicing_on_exercise_bike_during_cross_training_in_a_gym.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Young_attractive_man_practicing_on_exercise_bike_during_cross_training_in_a_gym.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Young_attractive_man_practicing_on_exercise_bike_during_cross_training_in_a_gym.jpg/960px-Young_attractive_man_practicing_on_exercise_bike_during_cross_training_in_a_gym.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Nenad Stojkovic",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "representation": "exact",
+      "representationNote": "Gym cross-training exercise on a stationary bike.",
+      "processing": {
+        "cropFocus": [
+          0.52,
+          0.43
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "dance",
+      "name": "Dance",
+      "imagePath": "images/interests/dance.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Danseur_de_Hip_Hop_sur_lAlexander_Platz_(Berlin)_(2705385061).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Danseur_de_Hip_Hop_sur_lAlexander_Platz_%28Berlin%29_%282705385061%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Danseur_de_Hip_Hop_sur_lAlexander_Platz_%28Berlin%29_%282705385061%29.jpg/960px-Danseur_de_Hip_Hop_sur_lAlexander_Platz_%28Berlin%29_%282705385061%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jean-Pierre Dalbéra from Paris, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "representation": "exact",
+      "representationNote": "Hip-hop dancer performing a floor move.",
+      "processing": {
+        "cropFocus": [
+          0.53,
+          0.56
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "football",
+      "name": "Football",
+      "imagePath": "images/interests/football.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kylin_Hill_Mississippi_State.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Kylin_Hill_Mississippi_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Kylin_Hill_Mississippi_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Jon Ross Myers",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "representation": "exact",
+      "representationNote": "American football running back carrying the ball.",
+      "processing": {
+        "cropFocus": [
+          0.49,
+          0.51
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "golf",
+      "name": "Golf",
+      "imagePath": "images/interests/golf.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Golf_swing_sunset.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Golf_swing_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Golf_swing_sunset.jpg/960px-Golf_swing_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Tourmandarin",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "representation": "exact",
+      "representationNote": "Golfer swinging at sunset.",
+      "processing": {
+        "cropFocus": [
+          0.49,
+          0.53
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "lacrosse",
+      "name": "Lacrosse",
+      "imagePath": "images/interests/lacrosse.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Girls_lacrosse_players.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Girls_lacrosse_players.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Girls_lacrosse_players.jpg/960px-Girls_lacrosse_players.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "keithjj (Pixabay)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "representation": "exact",
+      "representationNote": "Lacrosse players in action.",
+      "processing": {
+        "cropFocus": [
+          0.52,
+          0.5
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "maternity",
+      "name": "Maternity",
+      "imagePath": "images/interests/maternity.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_fit_pregnant_woman_(34192445141).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/A_fit_pregnant_woman_%2834192445141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/A_fit_pregnant_woman_%2834192445141%29.jpg/960px-A_fit_pregnant_woman_%2834192445141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "freestocks.org from Olsztyn, Poland",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "representation": "neutral",
+      "representationNote": "Pregnant woman in activewear; thematic representation, not a Nike Maternity product.",
+      "processing": {
+        "cropFocus": [
+          0.64,
+          0.5
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "n7",
+      "name": "N7",
+      "imagePath": "images/interests/n7.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Alissa_Pili_Lynx_2024.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Alissa_Pili_Lynx_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Alissa_Pili_Lynx_2024.jpg/960px-Alissa_Pili_Lynx_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "John Mac",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "representation": "neutral",
+      "representationNote": "Alissa Pili was the face of Nike N7 Holiday 2024 campaign; this separate game portrait does not depict an N7 product.",
+      "processing": {
+        "cropFocus": [
+          0.51,
+          0.27
+        ],
+        "cropFraction": 0.72,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      },
+      "contextUrl": "https://about.nike.com/en/newsroom/releases/nike-n7-holiday-2024-collection"
+    },
+    {
+      "id": "nike-sportswear",
+      "name": "Nike Sportswear",
+      "imagePath": "images/interests/nike-sportswear.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pet,_merk_Nike,_geheel_wit_met_zilverkleurig_Nike_logo,_objectnr_87415-1.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Pet%2C_merk_Nike%2C_geheel_wit_met_zilverkleurig_Nike_logo%2C_objectnr_87415-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pet%2C_merk_Nike%2C_geheel_wit_met_zilverkleurig_Nike_logo%2C_objectnr_87415-1.JPG/960px-Pet%2C_merk_Nike%2C_geheel_wit_met_zilverkleurig_Nike_logo%2C_objectnr_87415-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Nike",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "representation": "exact",
+      "representationNote": "Museum Rotterdam documents this Nike cap label as Nike / Sportswear.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      },
+      "contextUrl": "https://museumrotterdam.nl/collectie/item/87415-1"
+    },
+    {
+      "id": "running",
+      "name": "Running",
+      "imagePath": "images/interests/running.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2017_London_Marathon_-_Javier_Guerra.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/2017_London_Marathon_-_Javier_Guerra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2017_London_Marathon_-_Javier_Guerra.jpg/1280px-2017_London_Marathon_-_Javier_Guerra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Katie Chan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "representation": "exact",
+      "representationNote": "Marathon runner in motion.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.52
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/running-01.webp"
+      }
+    },
+    {
+      "id": "skateboarding",
+      "name": "Skateboarding",
+      "imagePath": "images/interests/skateboarding.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Person_doing_skateboard_trick_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Person_doing_skateboard_trick_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Person_doing_skateboard_trick_%28Unsplash%29.jpg/1280px-Person_doing_skateboard_trick_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Andrea Junqueira musiua",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "representation": "exact",
+      "representationNote": "Skateboarder performing a trick.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/sports-lifestyle-02.webp"
+      }
+    },
+    {
+      "id": "tennis",
+      "name": "Tennis",
+      "imagePath": "images/interests/tennis.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Female_Tennis_Player_About_to_Serve_(6736686675).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Female_Tennis_Player_About_to_Serve_%286736686675%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Female_Tennis_Player_About_to_Serve_%286736686675%29.jpg/960px-Female_Tennis_Player_About_to_Serve_%286736686675%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Daniel from Galashiels, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "representation": "exact",
+      "representationNote": "Tennis player preparing to serve.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "trail-running",
+      "name": "Trail Running",
+      "imagePath": "images/interests/trail-running.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tomas_Petrecek_-_Running_-_Jeseniky_mountains_2017.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Tomas_Petrecek_-_Running_-_Jeseniky_mountains_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Tomas_Petrecek_-_Running_-_Jeseniky_mountains_2017.jpg/1280px-Tomas_Petrecek_-_Running_-_Jeseniky_mountains_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Romanterik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "representation": "exact",
+      "representationNote": "Runner on a mountain trail.",
+      "processing": {
+        "cropFocus": [
+          0.62,
+          0.53
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/running-02.webp"
+      }
+    },
+    {
+      "id": "training",
+      "name": "Training",
+      "imagePath": "images/interests/training.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hamid-reza-rezaei-weightlifting.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hamid-reza-rezaei-weightlifting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Hamid-reza-rezaei-weightlifting.jpg/1280px-Hamid-reza-rezaei-weightlifting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hamidreza.rz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "representation": "exact",
+      "representationNote": "Athlete lifting weights in a gym.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/training-04.webp"
+      }
+    },
+    {
+      "id": "yoga",
+      "name": "Yoga",
+      "imagePath": "images/interests/yoga.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Uttitha_Trikonasana.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Uttitha_Trikonasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Uttitha_Trikonasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Matthew Greenfield",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "representation": "exact",
+      "representationNote": "Triangle yoga pose.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "cropFraction": 1.0,
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "square",
+        "size": [
+          512,
+          512
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    }
+  ]
+}

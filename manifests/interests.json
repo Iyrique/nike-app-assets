@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "collection": "interests",
+  "categories": [
+    {
+      "id": "air-max",
+      "name": "Air Max",
+      "imagePath": "images/interests/air-max.webp",
+      "position": 0
+    },
+    {
+      "id": "baseball",
+      "name": "Baseball",
+      "imagePath": "images/interests/baseball.webp",
+      "position": 1
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball",
+      "imagePath": "images/interests/basketball.webp",
+      "position": 2
+    },
+    {
+      "id": "big-and-tall",
+      "name": "Big & Tall",
+      "imagePath": "images/interests/big-and-tall.webp",
+      "position": 3
+    },
+    {
+      "id": "cross-training",
+      "name": "Cross-Training",
+      "imagePath": "images/interests/cross-training.webp",
+      "position": 4
+    },
+    {
+      "id": "dance",
+      "name": "Dance",
+      "imagePath": "images/interests/dance.webp",
+      "position": 5
+    },
+    {
+      "id": "football",
+      "name": "Football",
+      "imagePath": "images/interests/football.webp",
+      "position": 6
+    },
+    {
+      "id": "golf",
+      "name": "Golf",
+      "imagePath": "images/interests/golf.webp",
+      "position": 7
+    },
+    {
+      "id": "lacrosse",
+      "name": "Lacrosse",
+      "imagePath": "images/interests/lacrosse.webp",
+      "position": 8
+    },
+    {
+      "id": "maternity",
+      "name": "Maternity",
+      "imagePath": "images/interests/maternity.webp",
+      "position": 9
+    },
+    {
+      "id": "n7",
+      "name": "N7",
+      "imagePath": "images/interests/n7.webp",
+      "position": 10
+    },
+    {
+      "id": "nike-sportswear",
+      "name": "Nike Sportswear",
+      "imagePath": "images/interests/nike-sportswear.webp",
+      "position": 11
+    },
+    {
+      "id": "running",
+      "name": "Running",
+      "imagePath": "images/interests/running.webp",
+      "position": 12
+    },
+    {
+      "id": "skateboarding",
+      "name": "Skateboarding",
+      "imagePath": "images/interests/skateboarding.webp",
+      "position": 13
+    },
+    {
+      "id": "tennis",
+      "name": "Tennis",
+      "imagePath": "images/interests/tennis.webp",
+      "position": 14
+    },
+    {
+      "id": "trail-running",
+      "name": "Trail Running",
+      "imagePath": "images/interests/trail-running.webp",
+      "position": 15
+    },
+    {
+      "id": "training",
+      "name": "Training",
+      "imagePath": "images/interests/training.webp",
+      "position": 16
+    },
+    {
+      "id": "yoga",
+      "name": "Yoga",
+      "imagePath": "images/interests/yoga.webp",
+      "position": 17
+    }
+  ]
+}

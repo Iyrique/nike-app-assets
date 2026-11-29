@@ -11,6 +11,27 @@ from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "metadata" / "image_sources.json"
+INTEREST_SOURCES = ROOT / "metadata" / "interest_sources.json"
+INTEREST_CATEGORIES = (
+    ("air-max", "Air Max"),
+    ("baseball", "Baseball"),
+    ("basketball", "Basketball"),
+    ("big-and-tall", "Big & Tall"),
+    ("cross-training", "Cross-Training"),
+    ("dance", "Dance"),
+    ("football", "Football"),
+    ("golf", "Golf"),
+    ("lacrosse", "Lacrosse"),
+    ("maternity", "Maternity"),
+    ("n7", "N7"),
+    ("nike-sportswear", "Nike Sportswear"),
+    ("running", "Running"),
+    ("skateboarding", "Skateboarding"),
+    ("tennis", "Tennis"),
+    ("trail-running", "Trail Running"),
+    ("training", "Training"),
+    ("yoga", "Yoga"),
+)
 EXPECTED_COUNTS = {
     "running": 10,
     "basketball": 8,
@@ -37,6 +58,10 @@ def write_json(path: Path, value: dict[str, Any]) -> None:
 
 def image_path(asset_id: str) -> Path:
     return ROOT / "images" / "personalization" / f"{asset_id}.webp"
+
+
+def interest_image_path(asset_id: str) -> Path:
+    return ROOT / "images" / "interests" / f"{asset_id}.webp"
 
 
 def sha256(path: Path) -> str:

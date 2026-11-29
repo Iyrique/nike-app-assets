@@ -25,19 +25,23 @@ USER_AGENT = os.environ.get(
 )
 
 
-def download_path(record: dict[str, str]) -> Path:
+def download_path(record: dict[str, str], downloads: Path = DOWNLOADS) -> Path:
     suffix = Path(urlsplit(record["downloadUrl"]).path).suffix.lower()
     if suffix not in {".jpg", ".jpeg", ".png", ".webp"}:
         raise ValueError(f"Unsupported source extension for {record['id']}: {suffix}")
-    return DOWNLOADS / f"{record['id']}{suffix}"
+    return downloads / f"{record['id']}{suffix}"
 
 
-def download(record: dict[str, str]) -> str:
+def download(
+    record: dict[str, str],
+    processed_path: Path | None = None,
+    downloads: Path = DOWNLOADS,
+) -> str:
     asset_id = record["id"]
-    if image_path(asset_id).is_file():
+    if (processed_path or image_path(asset_id)).is_file():
         LOG.info("Already processed: %s", asset_id)
         return "processed"
-    destination = download_path(record)
+    destination = download_path(record, downloads)
     if destination.is_file() and destination.stat().st_size:
         LOG.info("Source rendition cached: %s", asset_id)
         return "cached"
