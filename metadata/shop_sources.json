@@ -1,0 +1,2172 @@
+{
+  "version": 1,
+  "collection": "shop",
+  "defaultCategory": "men",
+  "categories": [
+    {
+      "id": "men",
+      "name": "Men",
+      "position": 0,
+      "sections": [
+        {
+          "id": "featured",
+          "title": "Must-Haves, Best Sellers & More",
+          "type": "carousel",
+          "position": 0,
+          "items": [
+            {
+              "id": "best-sellers",
+              "title": "Best Sellers",
+              "position": 0
+            },
+            {
+              "id": "nike-air",
+              "title": "Featured in Nike Air",
+              "position": 1
+            },
+            {
+              "id": "running-essentials",
+              "title": "Running Essentials",
+              "position": 2
+            },
+            {
+              "id": "training-essentials",
+              "title": "Training Essentials",
+              "position": 3
+            },
+            {
+              "id": "everyday-style",
+              "title": "Everyday Style",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "id": "collections",
+          "title": null,
+          "type": "banners",
+          "position": 1,
+          "items": [
+            {
+              "id": "new-featured",
+              "title": "New & Featured",
+              "position": 0
+            },
+            {
+              "id": "shoes",
+              "title": "Shoes",
+              "position": 1
+            },
+            {
+              "id": "clothing",
+              "title": "Clothing",
+              "position": 2
+            },
+            {
+              "id": "accessories-equipment",
+              "title": "Accessories & Equipment",
+              "position": 3
+            },
+            {
+              "id": "running",
+              "title": "Running",
+              "position": 4
+            },
+            {
+              "id": "basketball",
+              "title": "Basketball",
+              "position": 5
+            },
+            {
+              "id": "training-gym",
+              "title": "Training & Gym",
+              "position": 6
+            },
+            {
+              "id": "football",
+              "title": "Football",
+              "position": 7
+            },
+            {
+              "id": "sale",
+              "title": "Sale",
+              "position": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "women",
+      "name": "Women",
+      "position": 1,
+      "sections": [
+        {
+          "id": "featured",
+          "title": "Must-Haves, Best Sellers & More",
+          "type": "carousel",
+          "position": 0,
+          "items": [
+            {
+              "id": "best-sellers",
+              "title": "Best Sellers",
+              "position": 0
+            },
+            {
+              "id": "nike-air",
+              "title": "Featured in Nike Air",
+              "position": 1
+            },
+            {
+              "id": "running-essentials",
+              "title": "Running Essentials",
+              "position": 2
+            },
+            {
+              "id": "training-essentials",
+              "title": "Training Essentials",
+              "position": 3
+            },
+            {
+              "id": "everyday-style",
+              "title": "Everyday Style",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "id": "collections",
+          "title": null,
+          "type": "banners",
+          "position": 1,
+          "items": [
+            {
+              "id": "new-featured",
+              "title": "New & Featured",
+              "position": 0
+            },
+            {
+              "id": "shoes",
+              "title": "Shoes",
+              "position": 1
+            },
+            {
+              "id": "clothing",
+              "title": "Clothing",
+              "position": 2
+            },
+            {
+              "id": "accessories-equipment",
+              "title": "Accessories & Equipment",
+              "position": 3
+            },
+            {
+              "id": "running",
+              "title": "Running",
+              "position": 4
+            },
+            {
+              "id": "yoga",
+              "title": "Yoga",
+              "position": 5
+            },
+            {
+              "id": "training-gym",
+              "title": "Training & Gym",
+              "position": 6
+            },
+            {
+              "id": "lifestyle",
+              "title": "Lifestyle",
+              "position": 7
+            },
+            {
+              "id": "sale",
+              "title": "Sale",
+              "position": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Kids",
+      "position": 2,
+      "sections": [
+        {
+          "id": "featured",
+          "title": "Must-Haves, Best Sellers & More",
+          "type": "carousel",
+          "position": 0,
+          "items": [
+            {
+              "id": "best-sellers",
+              "title": "Best Sellers",
+              "position": 0
+            },
+            {
+              "id": "nike-air",
+              "title": "Featured in Nike Air",
+              "position": 1
+            },
+            {
+              "id": "everyday-essentials",
+              "title": "Everyday Essentials",
+              "position": 2
+            },
+            {
+              "id": "play-sport",
+              "title": "Play & Sport",
+              "position": 3
+            },
+            {
+              "id": "back-to-school",
+              "title": "Back to School",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "id": "collections",
+          "title": null,
+          "type": "banners",
+          "position": 1,
+          "items": [
+            {
+              "id": "new-featured",
+              "title": "New & Featured",
+              "position": 0
+            },
+            {
+              "id": "shoes",
+              "title": "Shoes",
+              "position": 1
+            },
+            {
+              "id": "clothing",
+              "title": "Clothing",
+              "position": 2
+            },
+            {
+              "id": "accessories-equipment",
+              "title": "Accessories & Equipment",
+              "position": 3
+            },
+            {
+              "id": "older-kids",
+              "title": "Older Kids",
+              "position": 4
+            },
+            {
+              "id": "younger-kids",
+              "title": "Younger Kids",
+              "position": 5
+            },
+            {
+              "id": "babies-toddlers",
+              "title": "Babies & Toddlers",
+              "position": 6
+            },
+            {
+              "id": "sport-play",
+              "title": "Sport & Play",
+              "position": 7
+            },
+            {
+              "id": "sale",
+              "title": "Sale",
+              "position": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "categoryId": "men",
+      "sectionId": "featured",
+      "itemId": "best-sellers",
+      "title": "Best Sellers",
+      "imagePath": "images/shop/men/featured/best-sellers.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Man_in_Nike_shoes_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Man_in_Nike_shoes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Man_in_Nike_shoes_%28Unsplash%29.jpg/1920px-Man_in_Nike_shoes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Joseph Barrientos jbcreate_",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        5801,
+        3867
+      ],
+      "inputResolution": [
+        1920,
+        1280
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "neutral",
+      "representationNote": "Man wearing Nike sneakers; no sales ranking is claimed.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "featured",
+      "itemId": "nike-air",
+      "title": "Featured in Nike Air",
+      "imagePath": "images/shop/men/featured/nike-air.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Air_Max_Dn_01.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nike_Air_Max_Dn_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nike_Air_Max_Dn_01.jpg/1920px-Nike_Air_Max_Dn_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Pangalau",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalResolution": [
+        4634,
+        4634
+      ],
+      "inputResolution": [
+        1920,
+        1920
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "A documented Nike Air Max Dn shoe.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      },
+      "reusedFrom": "images/interests/air-max.webp"
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "featured",
+      "itemId": "running-essentials",
+      "title": "Running Essentials",
+      "imagePath": "images/shop/men/featured/running-essentials.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Runner_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/The_Runner_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/The_Runner_%28Unsplash%29.jpg/1280px-The_Runner_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "William Stitt willpower",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        3456,
+        5184
+      ],
+      "inputResolution": [
+        800,
+        1200
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "Runner preparing to start.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/running-08.webp"
+      },
+      "reusedFrom": "images/personalization/running-08.webp"
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "featured",
+      "itemId": "training-essentials",
+      "title": "Training Essentials",
+      "imagePath": "images/shop/men/featured/training-essentials.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hamid-reza-rezaei-weightlifting.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hamid-reza-rezaei-weightlifting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Hamid-reza-rezaei-weightlifting.jpg/1280px-Hamid-reza-rezaei-weightlifting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hamidreza.rz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalResolution": [
+        5184,
+        3456
+      ],
+      "inputResolution": [
+        1200,
+        800
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "Weightlifting training.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/training-04.webp"
+      },
+      "reusedFrom": "images/personalization/training-04.webp"
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "featured",
+      "itemId": "everyday-style",
+      "title": "Everyday Style",
+      "imagePath": "images/shop/men/featured/everyday-style.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Skater_carrying_skateboard_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Skater_carrying_skateboard_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Skater_carrying_skateboard_%28Unsplash%29.jpg/1280px-Skater_carrying_skateboard_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Brooke Cagle brookecagle",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        5274,
+        3516
+      ],
+      "inputResolution": [
+        1200,
+        800
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "Skateboard lifestyle photograph.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/sports-lifestyle-03.webp"
+      },
+      "reusedFrom": "images/personalization/sports-lifestyle-03.webp"
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "collections",
+      "itemId": "new-featured",
+      "title": "New & Featured",
+      "imagePath": "images/shop/men/banners/new-featured.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Air_Max_97_flash_photo.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Air_Max_97_flash_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Air_Max_97_flash_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Choledocho",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalResolution": [
+        1800,
+        1050
+      ],
+      "inputResolution": [
+        1800,
+        1050
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "neutral",
+      "representationNote": "Photographed Nike Air Max 97; no release date is claimed.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "collections",
+      "itemId": "shoes",
+      "title": "Shoes",
+      "imagePath": "images/shop/men/banners/shoes.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:High-Top_sneakers.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/High-Top_sneakers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/High-Top_sneakers.jpg/1920px-High-Top_sneakers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "MalcomXxtacy",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "originalResolution": [
+        4996,
+        3034
+      ],
+      "inputResolution": [
+        1920,
+        1166
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Photographed black Nike high-top shoes.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "collections",
+      "itemId": "clothing",
+      "title": "Clothing",
+      "imagePath": "images/shop/men/banners/clothing.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kettlebell_workout.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Kettlebell_workout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kettlebell_workout.jpg/1280px-Kettlebell_workout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Rafaelqcn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalResolution": [
+        5472,
+        3648
+      ],
+      "inputResolution": [
+        1200,
+        800
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Athlete in training clothes.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/training-06.webp"
+      },
+      "reusedFrom": "images/personalization/training-06.webp"
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "collections",
+      "itemId": "accessories-equipment",
+      "title": "Accessories & Equipment",
+      "imagePath": "images/shop/men/banners/accessories-equipment.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Gym_bag.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gym_bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gym_bag.jpg/1920px-Gym_bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "TudorTulok",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalResolution": [
+        7712,
+        4352
+      ],
+      "inputResolution": [
+        1920,
+        1083
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Gym bag and training accessories.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "collections",
+      "itemId": "running",
+      "title": "Running",
+      "imagePath": "images/shop/men/banners/running.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Runner_in_Stainburn_Forest_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Runner_in_Stainburn_Forest_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Runner_in_Stainburn_Forest_%28Unsplash%29.jpg/1280px-Runner_in_Stainburn_Forest_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jenny Hill jennyhill",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        4000,
+        2662
+      ],
+      "inputResolution": [
+        1200,
+        799
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Male runner outdoors.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/running-09.webp"
+      },
+      "reusedFrom": "images/personalization/running-09.webp"
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "collections",
+      "itemId": "basketball",
+      "title": "Basketball",
+      "imagePath": "images/shop/men/banners/basketball.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tamarcus_Brown_2016-11-04_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Tamarcus_Brown_2016-11-04_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Tamarcus_Brown_2016-11-04_%28Unsplash%29.jpg/1280px-Tamarcus_Brown_2016-11-04_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Tamarcus Brown tamarcusbrown",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        3500,
+        2333
+      ],
+      "inputResolution": [
+        1200,
+        800
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Basketball player with a ball.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/basketball-08.webp"
+      },
+      "reusedFrom": "images/personalization/basketball-08.webp"
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "collections",
+      "itemId": "training-gym",
+      "title": "Training & Gym",
+      "imagePath": "images/shop/men/banners/training-gym.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dubai_workout_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Dubai_workout_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dubai_workout_%28Unsplash%29.jpg/1280px-Dubai_workout_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Keit Trysh tryshphoto",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        3979,
+        2653
+      ],
+      "inputResolution": [
+        1200,
+        800
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Athlete doing bodyweight exercise.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/training-07.webp"
+      },
+      "reusedFrom": "images/personalization/training-07.webp"
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "collections",
+      "itemId": "football",
+      "title": "Football",
+      "imagePath": "images/shop/men/banners/football.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Football_on_fall_ground_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Football_on_fall_ground_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Football_on_fall_ground_%28Unsplash%29.jpg/1920px-Football_on_fall_ground_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "C MA chancema",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        5301,
+        5304
+      ],
+      "inputResolution": [
+        1920,
+        1921
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Association football on a field.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.63
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "men",
+      "sectionId": "collections",
+      "itemId": "sale",
+      "title": "Sale",
+      "imagePath": "images/shop/men/banners/sale.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mens_red_Nike_shoes_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Mens_red_Nike_shoes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mens_red_Nike_shoes_%28Unsplash%29.jpg/1280px-Mens_red_Nike_shoes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Tom Sodoge tomsdg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        5184,
+        3456
+      ],
+      "inputResolution": [
+        1200,
+        800
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "neutral",
+      "representationNote": "Running shoe photograph; no price or discount is claimed.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/sneakers-08.webp"
+      },
+      "reusedFrom": "images/personalization/sneakers-08.webp"
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "featured",
+      "itemId": "best-sellers",
+      "title": "Best Sellers",
+      "imagePath": "images/shop/women/featured/best-sellers.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sneakers_on_black_cubes_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sneakers_on_black_cubes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sneakers_on_black_cubes_%28Unsplash%29.jpg/1280px-Sneakers_on_black_cubes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Tom Sodoge tomsdg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        5184,
+        3456
+      ],
+      "inputResolution": [
+        1200,
+        800
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "neutral",
+      "representationNote": "Sneaker lifestyle photograph; no sales ranking is claimed.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/sneakers-05.webp"
+      },
+      "reusedFrom": "images/personalization/sneakers-05.webp"
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "featured",
+      "itemId": "nike-air",
+      "title": "Featured in Nike Air",
+      "imagePath": "images/shop/women/featured/nike-air.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Air_Max_90.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Nike_Air_Max_90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nike_Air_Max_90.jpg/1920px-Nike_Air_Max_90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mfagoaguna1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalResolution": [
+        4000,
+        3000
+      ],
+      "inputResolution": [
+        1920,
+        1440
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "Documented Nike Air Max 90 shoe; gender-neutral product photograph.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "featured",
+      "itemId": "running-essentials",
+      "title": "Running Essentials",
+      "imagePath": "images/shop/women/featured/running-essentials.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Minimalist_Running_(27522252312).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Minimalist_Running_%2827522252312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Minimalist_Running_%2827522252312%29.jpg/1280px-Minimalist_Running_%2827522252312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Chris Hunkeler from Carlsbad, California, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "originalResolution": [
+        2733,
+        4100
+      ],
+      "inputResolution": [
+        800,
+        1200
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "Female runner in motion.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/running-03.webp"
+      },
+      "reusedFrom": "images/personalization/running-03.webp"
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "featured",
+      "itemId": "training-essentials",
+      "title": "Training Essentials",
+      "imagePath": "images/shop/women/featured/training-essentials.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Attractive_sporty_woman_doing_overhead_press_in_gym_with_barbell.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Attractive_sporty_woman_doing_overhead_press_in_gym_with_barbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Attractive_sporty_woman_doing_overhead_press_in_gym_with_barbell.jpg/1280px-Attractive_sporty_woman_doing_overhead_press_in_gym_with_barbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Nenad Stojkovic",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "originalResolution": [
+        4016,
+        6016
+      ],
+      "inputResolution": [
+        801,
+        1200
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "Woman doing barbell training.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/training-03.webp"
+      },
+      "reusedFrom": "images/personalization/training-03.webp"
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "featured",
+      "itemId": "everyday-style",
+      "title": "Everyday Style",
+      "imagePath": "images/shop/women/featured/everyday-style.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lady_on_a_bike_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Lady_on_a_bike_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Lady_on_a_bike_%28Unsplash%29.jpg/1280px-Lady_on_a_bike_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Clem Onojeghuo clemono2",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        5400,
+        3600
+      ],
+      "inputResolution": [
+        1200,
+        800
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "Woman cycling in casual sportswear.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/sports-lifestyle-05.webp"
+      },
+      "reusedFrom": "images/personalization/sports-lifestyle-05.webp"
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "collections",
+      "itemId": "new-featured",
+      "title": "New & Featured",
+      "imagePath": "images/shop/women/banners/new-featured.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_ready_to_ball_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Nike_ready_to_ball_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Nike_ready_to_ball_%28Unsplash%29.jpg/1280px-Nike_ready_to_ball_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hermes Rivera hermez777",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        5208,
+        3202
+      ],
+      "inputResolution": [
+        1200,
+        738
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "neutral",
+      "representationNote": "Nike sneakers worn in a lifestyle setting; no release date is claimed.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/sneakers-02.webp"
+      },
+      "reusedFrom": "images/personalization/sneakers-02.webp"
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "collections",
+      "itemId": "shoes",
+      "title": "Shoes",
+      "imagePath": "images/shop/women/banners/shoes.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Womens_pink_running_shoes_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Womens_pink_running_shoes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Womens_pink_running_shoes_%28Unsplash%29.jpg/1920px-Womens_pink_running_shoes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hunter Johnson hjohnson02",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        4928,
+        3264
+      ],
+      "inputResolution": [
+        1920,
+        1272
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Women wearing pink running shoes.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "collections",
+      "itemId": "clothing",
+      "title": "Clothing",
+      "imagePath": "images/shop/women/banners/clothing.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Young_athletic_girl.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Young_athletic_girl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Young_athletic_girl.jpg/1920px-Young_athletic_girl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "VSerebrenikov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalResolution": [
+        3679,
+        2759
+      ],
+      "inputResolution": [
+        1920,
+        1440
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Woman wearing sportswear while stretching.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "collections",
+      "itemId": "accessories-equipment",
+      "title": "Accessories & Equipment",
+      "imagePath": "images/shop/women/banners/accessories-equipment.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pet,_merk_Nike,_geheel_wit_met_zilverkleurig_Nike_logo,_objectnr_87415-1.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Pet%2C_merk_Nike%2C_geheel_wit_met_zilverkleurig_Nike_logo%2C_objectnr_87415-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pet%2C_merk_Nike%2C_geheel_wit_met_zilverkleurig_Nike_logo%2C_objectnr_87415-1.JPG/1920px-Pet%2C_merk_Nike%2C_geheel_wit_met_zilverkleurig_Nike_logo%2C_objectnr_87415-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Nike",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "originalResolution": [
+        3872,
+        2592
+      ],
+      "inputResolution": [
+        1920,
+        1285
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "neutral",
+      "representationNote": "Documented Nike Sportswear cap; gender-neutral accessory.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      },
+      "reusedFrom": "images/interests/nike-sportswear.webp"
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "collections",
+      "itemId": "running",
+      "title": "Running",
+      "imagePath": "images/shop/women/banners/running.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Heat_1_of_the_Womens_100m_Semi-Final.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Heat_1_of_the_Womens_100m_Semi-Final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Heat_1_of_the_Womens_100m_Semi-Final.jpg/1280px-Heat_1_of_the_Womens_100m_Semi-Final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "William Warby from London, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "originalResolution": [
+        3217,
+        2413
+      ],
+      "inputResolution": [
+        1200,
+        900
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Women running on a track.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/running-06.webp"
+      },
+      "reusedFrom": "images/personalization/running-06.webp"
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "collections",
+      "itemId": "yoga",
+      "title": "Yoga",
+      "imagePath": "images/shop/women/banners/yoga.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Woman_in_the_park_doing_yoga_on_the_mat.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Woman_in_the_park_doing_yoga_on_the_mat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Woman_in_the_park_doing_yoga_on_the_mat.jpg/1920px-Woman_in_the_park_doing_yoga_on_the_mat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "originalResolution": [
+        6016,
+        4016
+      ],
+      "inputResolution": [
+        1920,
+        1282
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Woman practicing yoga in a park.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "collections",
+      "itemId": "training-gym",
+      "title": "Training & Gym",
+      "imagePath": "images/shop/women/banners/training-gym.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Gym_workout_session_focusing_on_strength_training_with_a_female_athlete_using_gym_equipment_in_a_fitness_studio.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Gym_workout_session_focusing_on_strength_training_with_a_female_athlete_using_gym_equipment_in_a_fitness_studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gym_workout_session_focusing_on_strength_training_with_a_female_athlete_using_gym_equipment_in_a_fitness_studio.jpg/1280px-Gym_workout_session_focusing_on_strength_training_with_a_female_athlete_using_gym_equipment_in_a_fitness_studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "originalResolution": [
+        4016,
+        6016
+      ],
+      "inputResolution": [
+        801,
+        1200
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Woman training on gym equipment.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/training-01.webp"
+      },
+      "reusedFrom": "images/personalization/training-01.webp"
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "collections",
+      "itemId": "lifestyle",
+      "title": "Lifestyle",
+      "imagePath": "images/shop/women/banners/lifestyle.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Surfer%27s_legs_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Surfer%27s_legs_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Surfer%27s_legs_%28Unsplash%29.jpg/1280px-Surfer%27s_legs_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "shane becker imshanebecker",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        2592,
+        1728
+      ],
+      "inputResolution": [
+        1200,
+        800
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "neutral",
+      "representationNote": "Surfer walking on a beach; gender is not identifiable.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/sports-lifestyle-08.webp"
+      },
+      "reusedFrom": "images/personalization/sports-lifestyle-08.webp"
+    },
+    {
+      "categoryId": "women",
+      "sectionId": "collections",
+      "itemId": "sale",
+      "title": "Sale",
+      "imagePath": "images/shop/women/banners/sale.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Guy_running_in_sneakers_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Guy_running_in_sneakers_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Guy_running_in_sneakers_%28Unsplash%29.jpg/1280px-Guy_running_in_sneakers_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Hunter Johnson hjohnson02",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        4928,
+        3264
+      ],
+      "inputResolution": [
+        1200,
+        795
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "neutral",
+      "representationNote": "Running shoe photograph; no price or discount is claimed.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true,
+        "sourceAssetPath": "images/personalization/sneakers-04.webp"
+      },
+      "reusedFrom": "images/personalization/sneakers-04.webp"
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "featured",
+      "itemId": "best-sellers",
+      "title": "Best Sellers",
+      "imagePath": "images/shop/kids/featured/best-sellers.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Stride_rite_sneakers_10101.jpeg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Stride_rite_sneakers_10101.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Stride_rite_sneakers_10101.jpeg/1920px-Stride_rite_sneakers_10101.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Zoe1013",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalResolution": [
+        4032,
+        3024
+      ],
+      "inputResolution": [
+        1920,
+        1440
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "neutral",
+      "representationNote": "Children’s sneakers; no sales ranking is claimed.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "featured",
+      "itemId": "nike-air",
+      "title": "Featured in Nike Air",
+      "imagePath": "images/shop/kids/featured/nike-air.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Air_Max_90_Junior.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Nike_Air_Max_90_Junior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Nike_Air_Max_90_Junior.jpg/1920px-Nike_Air_Max_90_Junior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ssu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalResolution": [
+        3598,
+        2698
+      ],
+      "inputResolution": [
+        1920,
+        1440
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "Documented Nike Air Max 90 Junior shoe.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "featured",
+      "itemId": "everyday-essentials",
+      "title": "Everyday Essentials",
+      "imagePath": "images/shop/kids/featured/everyday-essentials.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_pils%C4%93ta_rain_splashes_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/R%C4%ABgas_pils%C4%93ta_rain_splashes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/R%C4%ABgas_pils%C4%93ta_rain_splashes_%28Unsplash%29.jpg/1920px-R%C4%ABgas_pils%C4%93ta_rain_splashes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Daiga Ellaby daiga_ellaby",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        5184,
+        3456
+      ],
+      "inputResolution": [
+        1920,
+        1280
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "Child wearing sneakers outdoors.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "featured",
+      "itemId": "play-sport",
+      "title": "Play & Sport",
+      "imagePath": "images/shop/kids/featured/play-sport.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Myles_Tan_2016-04-16_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Myles_Tan_2016-04-16_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Myles_Tan_2016-04-16_%28Unsplash%29.jpg/1920px-Myles_Tan_2016-04-16_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Myles Tan mylestan",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        6000,
+        4000
+      ],
+      "inputResolution": [
+        1920,
+        1280
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "neutral",
+      "representationNote": "Child playing on a swing; play rather than organised sport.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "featured",
+      "itemId": "back-to-school",
+      "title": "Back to School",
+      "imagePath": "images/shop/kids/featured/back-to-school.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Boy-in-brown-hoodie-carrying-red-backpack-while-walking-on-207697.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Boy-in-brown-hoodie-carrying-red-backpack-while-walking-on-207697.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Boy-in-brown-hoodie-carrying-red-backpack-while-walking-on-207697.jpg/1920px-Boy-in-brown-hoodie-carrying-red-backpack-while-walking-on-207697.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "ambermb",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        3744,
+        5616
+      ],
+      "inputResolution": [
+        1920,
+        2880
+      ],
+      "finalResolution": [
+        800,
+        1000
+      ],
+      "representation": "exact",
+      "representationNote": "Child carrying a school backpack.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          800,
+          1000
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "collections",
+      "itemId": "new-featured",
+      "title": "New & Featured",
+      "imagePath": "images/shop/kids/banners/new-featured.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Girl_in_Snow_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Girl_in_Snow_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Girl_in_Snow_%28Unsplash%29.jpg/1920px-Girl_in_Snow_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jeremiah Higgins jerem1ah_h1gg1ns",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        6000,
+        4000
+      ],
+      "inputResolution": [
+        1920,
+        1280
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "neutral",
+      "representationNote": "Child in winter clothing; no release date is claimed.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "collections",
+      "itemId": "shoes",
+      "title": "Shoes",
+      "imagePath": "images/shop/kids/banners/shoes.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_pair_of_kids_sneakers.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/A_pair_of_kids_sneakers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/A_pair_of_kids_sneakers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Xzpq",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        737,
+        562
+      ],
+      "inputResolution": [
+        737,
+        562
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Pair of children’s sneakers.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "collections",
+      "itemId": "clothing",
+      "title": "Clothing",
+      "imagePath": "images/shop/kids/banners/clothing.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kids_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Kids_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kids_%28Unsplash%29.jpg/1920px-Kids_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Enis Yavuz enisyavuz",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        5472,
+        3648
+      ],
+      "inputResolution": [
+        1920,
+        1280
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Child wearing outdoor clothing.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "collections",
+      "itemId": "accessories-equipment",
+      "title": "Accessories & Equipment",
+      "imagePath": "images/shop/kids/banners/accessories-equipment.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Back_to_school_lunch_kid_with_backpack_(29529379805).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Back_to_school_lunch_kid_with_backpack_%2829529379805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Back_to_school_lunch_kid_with_backpack_%2829529379805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "author": "Personal Creations",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "originalResolution": [
+        1400,
+        720
+      ],
+      "inputResolution": [
+        1400,
+        720
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Child with backpacks and lunch accessories.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "collections",
+      "itemId": "older-kids",
+      "title": "Older Kids",
+      "imagePath": "images/shop/kids/banners/older-kids.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Skater_kid_in_Augusta_Common_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Skater_kid_in_Augusta_Common_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Skater_kid_in_Augusta_Common_%28Unsplash%29.jpg/1920px-Skater_kid_in_Augusta_Common_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Jase Daniels jasedaniels",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        6000,
+        4000
+      ],
+      "inputResolution": [
+        1920,
+        1280
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Older child riding a skateboard.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "collections",
+      "itemId": "younger-kids",
+      "title": "Younger Kids",
+      "imagePath": "images/shop/kids/banners/younger-kids.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Children_backyard_swimming_(Unsplash_XtOKVEyHP2s).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Children_backyard_swimming_%28Unsplash_XtOKVEyHP2s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Children_backyard_swimming_%28Unsplash_XtOKVEyHP2s%29.jpg/1920px-Children_backyard_swimming_%28Unsplash_XtOKVEyHP2s%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Brandon Morgan littleppl85",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        4288,
+        2848
+      ],
+      "inputResolution": [
+        1920,
+        1275
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "neutral",
+      "representationNote": "Children playing outdoors; age band is approximate.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "collections",
+      "itemId": "babies-toddlers",
+      "title": "Babies & Toddlers",
+      "imagePath": "images/shop/kids/banners/babies-toddlers.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Escape_from_the_sandbox_(Unsplash).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Escape_from_the_sandbox_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Escape_from_the_sandbox_%28Unsplash%29.jpg/1920px-Escape_from_the_sandbox_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Alexander Dummer 4dgraphic",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        7360,
+        4912
+      ],
+      "inputResolution": [
+        1920,
+        1281
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Toddler playing in a sandbox.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "collections",
+      "itemId": "sport-play",
+      "title": "Sport & Play",
+      "imagePath": "images/shop/kids/banners/sport-play.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Children_Soccer.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Children_Soccer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Children_Soccer.jpg/1920px-Children_Soccer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Babajide Jokodola",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalResolution": [
+        3600,
+        2400
+      ],
+      "inputResolution": [
+        1920,
+        1280
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "exact",
+      "representationNote": "Children playing association football.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    },
+    {
+      "categoryId": "kids",
+      "sectionId": "collections",
+      "itemId": "sale",
+      "title": "Sale",
+      "imagePath": "images/shop/kids/banners/sale.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kids_soccer_shoes_for_sale,_at_Soccer_Shop_Kamo.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Kids_soccer_shoes_for_sale%2C_at_Soccer_Shop_Kamo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kids_soccer_shoes_for_sale%2C_at_Soccer_Shop_Kamo.jpg/1920px-Kids_soccer_shoes_for_sale%2C_at_Soccer_Shop_Kamo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Syced",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "originalResolution": [
+        3000,
+        4000
+      ],
+      "inputResolution": [
+        1920,
+        2560
+      ],
+      "finalResolution": [
+        1200,
+        400
+      ],
+      "representation": "neutral",
+      "representationNote": "Children’s football shoes displayed in a shop; no discount is claimed.",
+      "processing": {
+        "cropFocus": [
+          0.5,
+          0.5
+        ],
+        "orientationCorrected": true,
+        "colorMode": "RGB",
+        "crop": "cover",
+        "size": [
+          1200,
+          400
+        ],
+        "format": "WebP",
+        "quality": 85,
+        "exifRemoved": true
+      }
+    }
+  ]
+}

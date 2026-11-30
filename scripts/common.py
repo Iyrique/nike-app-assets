@@ -12,6 +12,7 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "metadata" / "image_sources.json"
 INTEREST_SOURCES = ROOT / "metadata" / "interest_sources.json"
+SHOP_SOURCES = ROOT / "metadata" / "shop_sources.json"
 INTEREST_CATEGORIES = (
     ("air-max", "Air Max"),
     ("baseball", "Baseball"),

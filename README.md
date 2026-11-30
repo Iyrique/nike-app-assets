@@ -3,8 +3,9 @@
 Remote media dataset for an educational UIKit + Storyboard Nike Clone. The
 `personalization` contains 44 sports photographs prepared as WebP files for a
 full-screen mosaic. `interests` contains 18 square photographs for the Interests
-Selection list. Product, collection, and banner folders are ready for future
-content; their manifests contain no invented items.
+Selection list. `shop` contains three data-driven tabs, 15 featured cards, and
+27 wide banners. Product and collection manifests remain empty for a later
+catalog stage.
 
 ## Contents
 
@@ -21,8 +22,15 @@ relative path, category, tile size, position, and true width-to-height ratio in
 `manifests/personalization.json`. The 18 Interests files are at
 `images/interests/`; `manifests/interests.json` lists their stable IDs, English
 names, relative `imagePath` values, and alphabetical `position` values from 0.
-`imagePath` may be `null` if a suitably licensed image is unavailable. The two
-other manifests use version `1` and empty `items` arrays for future datasets.
+`imagePath` may be `null` if a suitably licensed image is unavailable. The
+`products` and `collections` manifests use version `1` and empty `items`
+arrays for future datasets.
+
+Shop photographs live under `images/shop/{category}/featured/` and
+`images/shop/{category}/banners/`. The Shop manifest and source catalog are
+`manifests/shop.json` and `metadata/shop_sources.json`; readable credits are in
+[`SHOP_ATTRIBUTION.md`](SHOP_ATTRIBUTION.md). Shop is a collection browser, not
+a product catalog: it has no prices, stock, sizes, or individual products.
 
 ## Use from UIKit
 
@@ -32,6 +40,7 @@ The repository uses the `master` branch. After publishing changes to
 ```text
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/personalization.json
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/interests.json
+https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/shop.json
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/images/interests/air-max.webp
 ```
 
@@ -133,6 +142,66 @@ func imageURL(for category: InterestCategory) -> URL? {
 Keep selection state in the app. The repository stores only display resources.
 Apply the circular image mask in UIKit; the WebP files are square and unmasked.
 
+### Shop manifest and UIKit integration
+
+`shop.json` has `version: 1`, `collection: "shop"`, a `defaultCategory` ID, and
+an ordered `categories` array. Each category has an ID, display name,
+`position`, and ordered `sections`. A section has an ID, optional `title`,
+`type`, `position`, and ordered `items`. An item has a stable kebab-case ID,
+title, nullable relative `imagePath`, and position. The supported section types
+are `carousel` for horizontally scrolling featured cards and `banners` for a
+vertical list of wide photographs. The current categories are Men, Women, and
+Kids; both their order and labels come from JSON. The app should sort by
+`position` at every level and use `defaultCategory` to select the initial tab.
+
+Featured images are 800 × 1000 px (4:5); banners are 1200 × 400 px (3:1).
+Both are RGB WebP at quality 85 without EXIF. The images contain no labels,
+buttons, overlays, or rounded corners. Keep layout, white text treatment,
+search control, cell dimensions, and interaction styling in UIKit/Storyboard.
+An item with `imagePath: null` remains in the UI data and needs an app-defined
+placeholder. Use the same repository base URL shown above for non-null paths.
+
+These models decode the full Shop manifest without category-specific Swift
+properties:
+
+```swift
+import Foundation
+
+struct ShopManifest: Codable {
+    let version: Int
+    let collection: String
+    let defaultCategory: String
+    let categories: [ShopCategory]
+}
+
+struct ShopCategory: Codable {
+    let id: String
+    let name: String
+    let position: Int
+    let sections: [ShopSection]
+}
+
+struct ShopSection: Codable {
+    let id: String
+    let title: String?
+    let type: String
+    let position: Int
+    let items: [ShopItem]
+}
+
+struct ShopItem: Codable {
+    let id: String
+    let title: String
+    let imagePath: String?
+    let position: Int
+}
+```
+
+Render the categories and sections by iterating the decoded arrays. Dispatch
+on `section.type` (`carousel` or `banners`) and handle an unknown type as an
+unsupported section. Adding a category, section, or item to the JSON then
+needs no new hard-coded category branch in the app.
+
 ## Photo sources and licenses
 
 All 44 files were located through the official Wikimedia Commons API. The
@@ -146,6 +215,13 @@ The Interests sources, original and rendition URLs, authors, licenses, crop
 settings, and representation notes are in
 [`metadata/interest_sources.json`](metadata/interest_sources.json); their readable
 credits are in [`INTERESTS_ATTRIBUTION.md`](INTERESTS_ATTRIBUTION.md).
+Shop source records in [`metadata/shop_sources.json`](metadata/shop_sources.json)
+include each item's category/section/ID, source page, original and processed
+image paths, download URL, author, license, original/input/final resolutions,
+crop focus, reuse source (if any), and exact or neutral thematic representation.
+The Shop credits are in [`SHOP_ATTRIBUTION.md`](SHOP_ATTRIBUTION.md). Labels such
+as Best Sellers, New & Featured, and Sale do not assert actual rankings,
+release dates, or discounts; those images are marked neutral in metadata.
 
 Air Max is represented by a photographed Air Max Dn. The Nike Sportswear cap
 is catalogued by Museum Rotterdam with a Nike/Sportswear label. The Big & Tall
@@ -164,14 +240,15 @@ Interests images were additionally cropped to squares, resized to 512 × 512 px,
 and encoded at quality 85 without EXIF. The
 repository's MIT `LICENSE` covers original scripts and configuration only;
 each photograph keeps its own license. When integrating these assets into an
-app, provide accessible photo credits from both metadata files.
+app, provide accessible photo credits from all three metadata files.
 
 ## Rebuild and validate
 
 Requires Python 3.11+ and Pillow. The metadata is the curated list of source
 files; collection reads it and downloads only missing source renditions. Downloads
-are cached locally in `.cache/downloads/` and `.cache/interest_downloads/`, both
-excluded from Git. Already processed images are skipped on repeat runs.
+are cached locally in `.cache/downloads/`, `.cache/interest_downloads/`, and
+`.cache/shop_downloads/`, all excluded from Git. Already processed images are
+skipped on repeat runs.
 
 ```bash
 python3 -m venv .venv
@@ -183,6 +260,9 @@ python scripts/generate_manifests.py
 python scripts/collect_interests.py
 python scripts/process_interests.py
 python scripts/generate_interests_manifest.py
+python scripts/collect_shop_assets.py
+python scripts/process_shop.py
+python scripts/generate_shop_manifest.py
 python scripts/validate_assets.py
 ```
 
@@ -194,9 +274,24 @@ its ID and name to `INTEREST_CATEGORIES` in `scripts/common.py`, add a sourced
 record to `metadata/interest_sources.json`, then rerun the Interests scripts.
 Validation checks JSON, IDs, order, metadata and licenses, image decoding and
 dimensions, safe relative paths, category counts, SHA-256 duplicates, and
-visually similar images using a 64-bit difference hash. It validates both
-Personalization and Interests in one run and warns when an Interests
-`imagePath` is `null`.
+visually similar images using a 64-bit difference hash. It validates
+Personalization, Interests, and Shop in one run and warns for any null
+`imagePath` in Interests or Shop. The Shop checks also require all 42 planned
+items, valid section types, a valid default category, and exact image ratios.
+
+To add a Shop category, add an ordered category and its sections/items to the
+`categories` array in `metadata/shop_sources.json`, then add one source record
+to its `images` array for each photographed item. Use a unique kebab-case ID
+within each parent, set sequential positions from zero, and supply a Commons
+file page, author, verifiable license, original and rendition URLs, dimensions,
+representation note, and crop parameters. The same procedure adds a card to
+`featured` (`carousel`) or a banner to `collections` (`banners`). Additional
+sections may use either supported type. If no permissible photograph is
+available, omit its source record and the generator will emit
+`imagePath: null` with a warning. Run the three Shop scripts above and then
+the validator. Existing outputs are reused. When replacing an existing item's
+source, remove its processed WebP first; a changed download URL then receives
+a new cache directory. No API credentials are required.
 
 ## Publishing
 

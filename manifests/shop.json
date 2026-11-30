@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "collection": "shop",
+  "defaultCategory": "men",
+  "categories": [
+    {
+      "id": "men",
+      "name": "Men",
+      "position": 0,
+      "sections": [
+        {
+          "id": "featured",
+          "title": "Must-Haves, Best Sellers & More",
+          "type": "carousel",
+          "position": 0,
+          "items": [
+            {
+              "id": "best-sellers",
+              "title": "Best Sellers",
+              "imagePath": "images/shop/men/featured/best-sellers.webp",
+              "position": 0
+            },
+            {
+              "id": "nike-air",
+              "title": "Featured in Nike Air",
+              "imagePath": "images/shop/men/featured/nike-air.webp",
+              "position": 1
+            },
+            {
+              "id": "running-essentials",
+              "title": "Running Essentials",
+              "imagePath": "images/shop/men/featured/running-essentials.webp",
+              "position": 2
+            },
+            {
+              "id": "training-essentials",
+              "title": "Training Essentials",
+              "imagePath": "images/shop/men/featured/training-essentials.webp",
+              "position": 3
+            },
+            {
+              "id": "everyday-style",
+              "title": "Everyday Style",
+              "imagePath": "images/shop/men/featured/everyday-style.webp",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "id": "collections",
+          "title": null,
+          "type": "banners",
+          "position": 1,
+          "items": [
+            {
+              "id": "new-featured",
+              "title": "New & Featured",
+              "imagePath": "images/shop/men/banners/new-featured.webp",
+              "position": 0
+            },
+            {
+              "id": "shoes",
+              "title": "Shoes",
+              "imagePath": "images/shop/men/banners/shoes.webp",
+              "position": 1
+            },
+            {
+              "id": "clothing",
+              "title": "Clothing",
+              "imagePath": "images/shop/men/banners/clothing.webp",
+              "position": 2
+            },
+            {
+              "id": "accessories-equipment",
+              "title": "Accessories & Equipment",
+              "imagePath": "images/shop/men/banners/accessories-equipment.webp",
+              "position": 3
+            },
+            {
+              "id": "running",
+              "title": "Running",
+              "imagePath": "images/shop/men/banners/running.webp",
+              "position": 4
+            },
+            {
+              "id": "basketball",
+              "title": "Basketball",
+              "imagePath": "images/shop/men/banners/basketball.webp",
+              "position": 5
+            },
+            {
+              "id": "training-gym",
+              "title": "Training & Gym",
+              "imagePath": "images/shop/men/banners/training-gym.webp",
+              "position": 6
+            },
+            {
+              "id": "football",
+              "title": "Football",
+              "imagePath": "images/shop/men/banners/football.webp",
+              "position": 7
+            },
+            {
+              "id": "sale",
+              "title": "Sale",
+              "imagePath": "images/shop/men/banners/sale.webp",
+              "position": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "women",
+      "name": "Women",
+      "position": 1,
+      "sections": [
+        {
+          "id": "featured",
+          "title": "Must-Haves, Best Sellers & More",
+          "type": "carousel",
+          "position": 0,
+          "items": [
+            {
+              "id": "best-sellers",
+              "title": "Best Sellers",
+              "imagePath": "images/shop/women/featured/best-sellers.webp",
+              "position": 0
+            },
+            {
+              "id": "nike-air",
+              "title": "Featured in Nike Air",
+              "imagePath": "images/shop/women/featured/nike-air.webp",
+              "position": 1
+            },
+            {
+              "id": "running-essentials",
+              "title": "Running Essentials",
+              "imagePath": "images/shop/women/featured/running-essentials.webp",
+              "position": 2
+            },
+            {
+              "id": "training-essentials",
+              "title": "Training Essentials",
+              "imagePath": "images/shop/women/featured/training-essentials.webp",
+              "position": 3
+            },
+            {
+              "id": "everyday-style",
+              "title": "Everyday Style",
+              "imagePath": "images/shop/women/featured/everyday-style.webp",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "id": "collections",
+          "title": null,
+          "type": "banners",
+          "position": 1,
+          "items": [
+            {
+              "id": "new-featured",
+              "title": "New & Featured",
+              "imagePath": "images/shop/women/banners/new-featured.webp",
+              "position": 0
+            },
+            {
+              "id": "shoes",
+              "title": "Shoes",
+              "imagePath": "images/shop/women/banners/shoes.webp",
+              "position": 1
+            },
+            {
+              "id": "clothing",
+              "title": "Clothing",
+              "imagePath": "images/shop/women/banners/clothing.webp",
+              "position": 2
+            },
+            {
+              "id": "accessories-equipment",
+              "title": "Accessories & Equipment",
+              "imagePath": "images/shop/women/banners/accessories-equipment.webp",
+              "position": 3
+            },
+            {
+              "id": "running",
+              "title": "Running",
+              "imagePath": "images/shop/women/banners/running.webp",
+              "position": 4
+            },
+            {
+              "id": "yoga",
+              "title": "Yoga",
+              "imagePath": "images/shop/women/banners/yoga.webp",
+              "position": 5
+            },
+            {
+              "id": "training-gym",
+              "title": "Training & Gym",
+              "imagePath": "images/shop/women/banners/training-gym.webp",
+              "position": 6
+            },
+            {
+              "id": "lifestyle",
+              "title": "Lifestyle",
+              "imagePath": "images/shop/women/banners/lifestyle.webp",
+              "position": 7
+            },
+            {
+              "id": "sale",
+              "title": "Sale",
+              "imagePath": "images/shop/women/banners/sale.webp",
+              "position": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Kids",
+      "position": 2,
+      "sections": [
+        {
+          "id": "featured",
+          "title": "Must-Haves, Best Sellers & More",
+          "type": "carousel",
+          "position": 0,
+          "items": [
+            {
+              "id": "best-sellers",
+              "title": "Best Sellers",
+              "imagePath": "images/shop/kids/featured/best-sellers.webp",
+              "position": 0
+            },
+            {
+              "id": "nike-air",
+              "title": "Featured in Nike Air",
+              "imagePath": "images/shop/kids/featured/nike-air.webp",
+              "position": 1
+            },
+            {
+              "id": "everyday-essentials",
+              "title": "Everyday Essentials",
+              "imagePath": "images/shop/kids/featured/everyday-essentials.webp",
+              "position": 2
+            },
+            {
+              "id": "play-sport",
+              "title": "Play & Sport",
+              "imagePath": "images/shop/kids/featured/play-sport.webp",
+              "position": 3
+            },
+            {
+              "id": "back-to-school",
+              "title": "Back to School",
+              "imagePath": "images/shop/kids/featured/back-to-school.webp",
+              "position": 4
+            }
+          ]
+        },
+        {
+          "id": "collections",
+          "title": null,
+          "type": "banners",
+          "position": 1,
+          "items": [
+            {
+              "id": "new-featured",
+              "title": "New & Featured",
+              "imagePath": "images/shop/kids/banners/new-featured.webp",
+              "position": 0
+            },
+            {
+              "id": "shoes",
+              "title": "Shoes",
+              "imagePath": "images/shop/kids/banners/shoes.webp",
+              "position": 1
+            },
+            {
+              "id": "clothing",
+              "title": "Clothing",
+              "imagePath": "images/shop/kids/banners/clothing.webp",
+              "position": 2
+            },
+            {
+              "id": "accessories-equipment",
+              "title": "Accessories & Equipment",
+              "imagePath": "images/shop/kids/banners/accessories-equipment.webp",
+              "position": 3
+            },
+            {
+              "id": "older-kids",
+              "title": "Older Kids",
+              "imagePath": "images/shop/kids/banners/older-kids.webp",
+              "position": 4
+            },
+            {
+              "id": "younger-kids",
+              "title": "Younger Kids",
+              "imagePath": "images/shop/kids/banners/younger-kids.webp",
+              "position": 5
+            },
+            {
+              "id": "babies-toddlers",
+              "title": "Babies & Toddlers",
+              "imagePath": "images/shop/kids/banners/babies-toddlers.webp",
+              "position": 6
+            },
+            {
+              "id": "sport-play",
+              "title": "Sport & Play",
+              "imagePath": "images/shop/kids/banners/sport-play.webp",
+              "position": 7
+            },
+            {
+              "id": "sale",
+              "title": "Sale",
+              "imagePath": "images/shop/kids/banners/sale.webp",
+              "position": 8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

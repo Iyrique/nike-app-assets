@@ -14,6 +14,7 @@ from common import (
     EXPECTED_COUNTS, INTEREST_CATEGORIES, INTEREST_SOURCES, ROOT, SOURCES,
     hash_distance, perceptual_hash, read_json, sha256,
 )
+from validate_shop import validate_shop
 
 LOG = logging.getLogger("validate_assets")
 REQUIRED_SOURCE_FIELDS = ("id", "source", "sourcePage", "author", "license", "licenseUrl", "originalUrl", "downloadUrl", "category")
@@ -322,6 +323,9 @@ def main() -> int:
         errors = validate()
         interest_errors, warnings = validate_interests()
         errors.extend(interest_errors)
+        shop_errors, shop_warnings, shop_counts = validate_shop()
+        errors.extend(shop_errors)
+        warnings.extend(shop_warnings)
     except (OSError, ValueError, KeyError, TypeError) as exc:
         LOG.error("Validation could not complete: %s", exc)
         return 1
@@ -332,7 +336,12 @@ def main() -> int:
             LOG.error("%s", error)
         LOG.error("Validation failed with %d error(s)", len(errors))
         return 1
-    LOG.info("Validation passed: 44 Personalization images, 18 Interests categories (%d images)", 18 - len(warnings))
+    LOG.info(
+        "Validation passed: 44 Personalization images, 18 Interests images, "
+        "%d Shop categories, %d sections, %d cards, %d banners (%d images)",
+        shop_counts["categories"], shop_counts["sections"], shop_counts["cards"],
+        shop_counts["banners"], shop_counts["images"],
+    )
     return 0
 
 
