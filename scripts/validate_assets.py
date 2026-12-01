@@ -342,11 +342,13 @@ def main() -> int:
     LOG.info(
         "Validation passed: 44 Personalization images, 18 Interests images, "
         "%d Shop categories, %d sections, %d cards, %d banners (%d images), "
-        "%d product catalogs with %d entries (%d unique products, %d images)",
+        "%d product catalogs with %d entries (%d unique products, %d images), "
+        "detail manifests: %d; gallery images: %d",
         shop_counts["categories"], shop_counts["sections"], shop_counts["cards"],
         shop_counts["banners"], shop_counts["images"],
         catalog_counts["catalogs"], catalog_counts["products"],
         catalog_counts["uniqueProducts"], catalog_counts["images"],
+        catalog_counts["details"], catalog_counts["detailImages"],
     )
     return 0
 

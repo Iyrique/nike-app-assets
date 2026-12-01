@@ -39,10 +39,11 @@
       "name": "Nike Air Max 90",
       "description": "Men's lifestyle shoes",
       "categoryIds": ["shoes"],
-      "imagePath": "images/shop/women/featured/nike-air.webp",
+      "imagePath": "images/products/air-max-90/black-side.webp",
+      "detailsPath": "manifests/products/nike-air-max-90.json",
       "price": 130,
       "currency": "USD",
-      "colorsCount": 3,
+      "colorsCount": 2,
       "inStock": true,
       "position": 2
     },

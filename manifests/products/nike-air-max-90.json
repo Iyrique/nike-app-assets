@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "nike-air-max-90",
+  "name": "Nike Air Max 90",
+  "defaultVariant": "black",
+  "variants": [
+    {
+      "id": "black",
+      "name": "Black",
+      "previewImagePath": "images/products/air-max-90/black-side.webp",
+      "images": [
+        "images/products/air-max-90/black-side.webp"
+      ]
+    },
+    {
+      "id": "infrared",
+      "name": "Infrared",
+      "previewImagePath": "images/products/air-max-90/infrared-side.webp",
+      "images": [
+        "images/products/air-max-90/infrared-side.webp"
+      ]
+    }
+  ]
+}

@@ -10,9 +10,11 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Air_Force_1_%2707_LV8_(53783096186).png",
       "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Nike_Air_Force_1_%2707_LV8_%2853783096186%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Nike_Air_Force_1_%2707_LV8_%2853783096186%29.png/960px-Nike_Air_Force_1_%2707_LV8_%2853783096186%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "author": "38142119@N00",
+      "author": "The Marmot (38142119@N00)",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "originalResolution": [4032, 3024],
+      "renditionResolution": [960, 720],
       "processing": {
         "orientationCorrected": true,
         "fit": "contain",
@@ -202,7 +204,7 @@
     {
       "id": "nike-air-max-90",
       "name": "Nike Air Max 90",
-      "imagePath": "images/shop/women/featured/nike-air.webp",
+      "imagePath": "images/products/air-max-90/black-side.webp",
       "source": "Wikimedia Commons",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Air_Max_90.jpg",
       "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Nike_Air_Max_90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -210,9 +212,62 @@
       "author": "Mfagoaguna1",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "reusedFrom": "images/shop/women/featured/nike-air.webp",
+      "originalResolution": [4000, 3000],
+      "renditionResolution": [1920, 1440],
+      "detailNote": "The Black and Infrared labels identify two photographed colorways of Nike Air Max 90. One licensed source photograph is available for each. The black image was reprocessed from the same Commons rendition used by the Shop image so the whole shoe remains visible.",
       "processing": {
-        "reusedWithoutModification": true
+        "orientationCorrected": true,
+        "fit": "contain",
+        "cropBox": [230, 180, 1600, 920],
+        "contentBox": [760, 960],
+        "canvasSize": [800, 1000],
+        "background": "#f4f4f4",
+        "format": "WebP",
+        "quality": 82,
+        "exifRemoved": true
+      },
+      "galleryImages": [
+        {
+          "id": "nike-air-max-90-infrared",
+          "imagePath": "images/products/air-max-90/infrared-side.webp",
+          "source": "Wikimedia Commons",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Air_Max_90_Infrared_(4805905007).jpg",
+          "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nike_Air_Max_90_Infrared_%284805905007%29.jpg",
+          "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nike_Air_Max_90_Infrared_%284805905007%29.jpg",
+          "author": "Christian H.",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "originalResolution": [3648, 2736],
+          "renditionResolution": [3648, 2736],
+          "processing": {
+            "orientationCorrected": true,
+            "fit": "contain",
+            "contentBox": [760, 960],
+            "canvasSize": [800, 1000],
+            "background": "#f4f4f4",
+            "format": "WebP",
+            "quality": 82,
+            "exifRemoved": true
+          }
+        }
+      ],
+      "details": {
+        "catalogs": ["best-sellers", "shoes"],
+        "defaultVariant": "black",
+        "variants": [
+          {
+            "id": "black",
+            "name": "Black",
+            "previewImagePath": "images/products/air-max-90/black-side.webp",
+            "images": ["images/products/air-max-90/black-side.webp"]
+          },
+          {
+            "id": "infrared",
+            "name": "Infrared",
+            "previewImagePath": "images/products/air-max-90/infrared-side.webp",
+            "images": ["images/products/air-max-90/infrared-side.webp"]
+          }
+        ]
       }
     }
   ]

@@ -1,15 +1,16 @@
 # Product photograph credits and licenses
 
-These product photographs are from Wikimedia Commons. Downloaded images were reoriented,
-fit on 800 × 1000 px neutral canvases, converted to RGB WebP at quality 82, and
-saved without EXIF. The Nike Sportswear Cap was adapted from the existing Interests
-asset; the Air Max 90 file is reused unchanged from Shop. The repository MIT license
-does not replace the photographs' licenses. The WebP derivatives retain the
-licenses listed below.
+These photographs are from Wikimedia Commons. Downloaded images were reoriented,
+fit on 800 × 1000 px neutral canvases without stretching or cropping the products,
+converted to RGB WebP at quality 82, and saved without EXIF. The Nike Sportswear
+Cap was adapted from the existing Interests asset. The Air Max 90 Black photo
+uses the same Commons source as an existing Shop asset, with a different crop that
+keeps the entire shoe visible. The repository MIT license does not replace the photographs'
+licenses. The WebP derivatives retain the licenses listed below.
 
 | Product | Author | Original photograph | License | Local image |
 | --- | --- | --- | --- | --- |
-| Nike Air Force 1 '07 LV8 | 38142119@N00 | [Commons file](<https://commons.wikimedia.org/wiki/File:Nike_Air_Force_1_%2707_LV8_(53783096186).png>) | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) | `images/products/nike-air-force-1-07-lv8.webp` |
+| Nike Air Force 1 '07 LV8 | The Marmot (38142119@N00) | [Commons file](<https://commons.wikimedia.org/wiki/File:Nike_Air_Force_1_%2707_LV8_(53783096186).png>) | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) | `images/products/nike-air-force-1-07-lv8.webp` |
 | Nike Dunk Low | Quimacian | [Commons file](<https://commons.wikimedia.org/wiki/File:Nike_Dunk_Low.jpg>) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) | `images/products/nike-dunk-low.webp` |
 | Nike Zoom Pegasus 38 | Ssu | [Commons file](<https://commons.wikimedia.org/wiki/File:Nike_Zoom_Pegasus_38_running_shoe.jpg>) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) | `images/products/nike-zoom-pegasus-38.webp` |
 | Nike Metcon 5 | ajay_suresh | [Commons file](<https://commons.wikimedia.org/wiki/File:Gym_Shoes_-_Nike_Metcon_(51080442242).jpg>) | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) | `images/products/nike-metcon-5.webp` |
@@ -17,7 +18,15 @@ licenses listed below.
 | Nike Colab AW77 Hoodie | BrokenSphere | [Commons file](<https://commons.wikimedia.org/wiki/File:Nike_Colab_(France-So_Me)_AW77_Men%27s_Hoodie.JPG>) | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) | `images/products/nike-colab-aw77-hoodie.webp` |
 | Nike Reversible Jacket | Nike | [Commons file](<https://commons.wikimedia.org/wiki/File:Zwarte_jas,_merk_Nike,_ritssluiting,_omkeerbaar,_objectnr_86521(1).JPG>) | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) | `images/products/nike-reversible-jacket.webp` |
 | Nike Sportswear Cap | Nike | [Commons file](<https://commons.wikimedia.org/wiki/File:Pet,_merk_Nike,_geheel_wit_met_zilverkleurig_Nike_logo,_objectnr_87415-1.JPG>) | [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0>) | `images/products/nike-sportswear-cap.webp` |
-| Nike Air Max 90 | Mfagoaguna1 | [Commons file](<https://commons.wikimedia.org/wiki/File:Nike_Air_Max_90.jpg>) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) | `images/shop/women/featured/nike-air.webp` |
+| Nike Air Max 90 | Mfagoaguna1 | [Commons file](<https://commons.wikimedia.org/wiki/File:Nike_Air_Max_90.jpg>) | [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0>) | `images/products/air-max-90/black-side.webp` |
+| Nike Air Max 90 | Christian H. | [Commons file](<https://commons.wikimedia.org/wiki/File:Nike_Air_Max_90_Infrared_(4805905007).jpg>) | [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0>) | `images/products/air-max-90/infrared-side.webp` |
+
+`images/products/air-max-90/black-side.webp`: source 4000 × 3000 px, processed input 1920 × 1440 px, WebP 800 × 1000 px.
+`images/products/air-max-90/infrared-side.webp`: source 3648 × 2736 px, processed input 3648 × 2736 px, WebP 800 × 1000 px.
+The Black and Infrared labels identify two photographed colorways of Nike Air
+Max 90. One licensed source photograph is available for each. The black image
+was reprocessed from the same Commons rendition used by the Shop image so the
+whole shoe remains visible.
 
 When reusing CC BY or CC BY-SA photographs, retain the author, source page, license
 link, and notice of the WebP conversion and reframing. Adapted CC BY-SA images must

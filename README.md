@@ -38,10 +38,17 @@ The catalogs are `manifests/catalogs/best-sellers.json` and
 Product records have an ID, name, description, `categoryIds`, relative
 `imagePath`, USD price, color count, stock flag, and position. `all` is a
 virtual filter: show every product without listing `all` in `categoryIds`.
-Prices, color counts, stock flags, and the Best Sellers grouping are sample
-data for the educational app, not live Nike inventory or rankings. Product
-photo credits and licenses are in [`PRODUCT_ATTRIBUTION.md`](PRODUCT_ATTRIBUTION.md)
-and `metadata/product_sources.json`.
+Prices, stock flags, and the Best Sellers grouping are sample data for the
+educational app, not live Nike inventory or rankings. Color counts for products
+without details are also samples. A product with `detailsPath` has a detail
+manifest under `manifests/products/`; its `colorsCount` equals the number of
+prepared variants. The Air Max 90 is currently the only detailed product,
+linked from both catalogs. Its Black and Infrared variants have one licensed
+photograph each. The Black image comes from the same source as the existing
+Shop image, but is reframed so the entire shoe is visible.
+Product photo credits and licenses are in
+[`PRODUCT_ATTRIBUTION.md`](PRODUCT_ATTRIBUTION.md) and
+`metadata/product_sources.json`.
 
 ## Use from UIKit
 
@@ -54,6 +61,7 @@ https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/inter
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/shop.json
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/catalogs/best-sellers.json
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/catalogs/shoes.json
+https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/products/nike-air-max-90.json
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/images/interests/air-max.webp
 ```
 
@@ -220,6 +228,17 @@ For an item with `catalogPath`, append that relative path to the same base URL
 and decode the catalog manifest separately. Older decoders without this optional
 field continue to decode `shop.json` because its existing fields are unchanged.
 
+A catalog product may have a `detailsPath`. Append it to the same base URL to
+load a product detail manifest with `version`, `id`, `name`, `defaultVariant`,
+and `variants`. Each variant has a stable `id`, display `name`,
+`previewImagePath`, and ordered `images` array. Use `defaultVariant` to select
+the initial variant; the variant IDs, image counts, and gallery paths all come
+from JSON. Both `previewImagePath` and each `images` entry are repository-relative
+WebP paths. The catalog `imagePath` matches the default variant's preview.
+An optional `detailsPath` lets existing catalog decoders continue to read
+products without a detail card. Once the app implements this generic detail
+schema, more product details can be added without product-specific Swift code.
+
 ## Photo sources and licenses
 
 All 44 files were located through the official Wikimedia Commons API. The
@@ -258,15 +277,15 @@ Interests images were additionally cropped to squares, resized to 512 × 512 px,
 and encoded at quality 85 without EXIF. The
 repository's MIT `LICENSE` covers original scripts and configuration only;
 each photograph keeps its own license. When integrating these assets into an
-app, provide accessible photo credits from all three metadata files.
+app, provide accessible photo credits from all four source metadata files.
 
 ## Rebuild and validate
 
 Requires Python 3.11+ and Pillow. The metadata is the curated list of source
 files; collection reads it and downloads only missing source renditions. Downloads
-are cached locally in `.cache/downloads/`, `.cache/interest_downloads/`, and
-`.cache/shop_downloads/`, all excluded from Git. Already processed images are
-skipped on repeat runs.
+are cached locally in `.cache/downloads/`, `.cache/interest_downloads/`,
+`.cache/shop_downloads/`, and `.cache/product_downloads/`, all excluded from
+Git. Already processed images are skipped on repeat runs.
 
 ```bash
 python3 -m venv .venv
@@ -281,6 +300,8 @@ python scripts/generate_interests_manifest.py
 python scripts/collect_shop_assets.py
 python scripts/process_shop.py
 python scripts/generate_shop_manifest.py
+python scripts/process_product_details.py
+python scripts/generate_product_details.py
 python scripts/validate_assets.py
 ```
 
@@ -298,7 +319,24 @@ Personalization, Interests, and Shop in one run and warns for any null
 items, valid section types, a valid default category, and exact image ratios.
 The catalog checks verify both Men `catalogPath` links, six products per catalog,
 unique IDs, virtual `all` filters, category membership, product fields, WebP
-files, shared product consistency, and photo source credits.
+files, shared product consistency, and photo source credits. Detail checks
+verify every `detailsPath`, product ID and name, declared catalog membership,
+unique variant IDs, a present `defaultVariant`, all preview/gallery images,
+WebP format and 800 × 1000 px dimensions, no duplicate gallery paths or files,
+photo credits, and `colorsCount` against the prepared variants.
+
+To add a detail card, add a `details` object to its record in
+`metadata/product_sources.json` with `catalogs`, `defaultVariant`, and
+`variants`. Put licensed source records for any new gallery files in that
+record's optional `galleryImages` array; reuse the catalog image path when
+possible. Run `scripts/process_product_details.py` to download missing sources
+and fit new photographs as 800 × 1000 px RGB WebP on a neutral canvas without
+stretching or cropping the shoe. An optional `processing.cropBox` trims only
+background around the product. Then run `scripts/generate_product_details.py`.
+Add the generated relative `detailsPath`
+to the product in each listed catalog and set its `colorsCount` to the number
+of variants. The generator also refreshes `PRODUCT_ATTRIBUTION.md`; the
+validator catches missing catalog links, images, credits, and count mismatches.
 
 To add a Shop category, add an ordered category and its sections/items to the
 `categories` array in `metadata/shop_sources.json`, then add one source record
