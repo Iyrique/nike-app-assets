@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "collection": "product-sources",
+  "images": [
+    {
+      "id": "nike-air-force-1-07-lv8",
+      "name": "Nike Air Force 1 '07 LV8",
+      "imagePath": "images/products/nike-air-force-1-07-lv8.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Air_Force_1_%2707_LV8_(53783096186).png",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Nike_Air_Force_1_%2707_LV8_%2853783096186%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Nike_Air_Force_1_%2707_LV8_%2853783096186%29.png/960px-Nike_Air_Force_1_%2707_LV8_%2853783096186%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "38142119@N00",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "processing": {
+        "orientationCorrected": true,
+        "fit": "contain",
+        "canvasSize": [
+          800,
+          1000
+        ],
+        "background": "#f4f4f4",
+        "format": "WebP",
+        "quality": 82,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "nike-dunk-low",
+      "name": "Nike Dunk Low",
+      "imagePath": "images/products/nike-dunk-low.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Dunk_Low.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Nike_Dunk_Low.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Nike_Dunk_Low.jpg/960px-Nike_Dunk_Low.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Quimacian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "processing": {
+        "orientationCorrected": true,
+        "fit": "contain",
+        "canvasSize": [
+          800,
+          1000
+        ],
+        "background": "#f4f4f4",
+        "format": "WebP",
+        "quality": 82,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "nike-zoom-pegasus-38",
+      "name": "Nike Zoom Pegasus 38",
+      "imagePath": "images/products/nike-zoom-pegasus-38.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Zoom_Pegasus_38_running_shoe.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Nike_Zoom_Pegasus_38_running_shoe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Nike_Zoom_Pegasus_38_running_shoe.jpg/960px-Nike_Zoom_Pegasus_38_running_shoe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Ssu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "processing": {
+        "orientationCorrected": true,
+        "fit": "contain",
+        "canvasSize": [
+          800,
+          1000
+        ],
+        "background": "#f4f4f4",
+        "format": "WebP",
+        "quality": 82,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "nike-metcon-5",
+      "name": "Nike Metcon 5",
+      "imagePath": "images/products/nike-metcon-5.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Gym_Shoes_-_Nike_Metcon_(51080442242).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Gym_Shoes_-_Nike_Metcon_%2851080442242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Gym_Shoes_-_Nike_Metcon_%2851080442242%29.jpg/960px-Gym_Shoes_-_Nike_Metcon_%2851080442242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "ajay_suresh",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "processing": {
+        "orientationCorrected": true,
+        "fit": "contain",
+        "canvasSize": [
+          800,
+          1000
+        ],
+        "background": "#f4f4f4",
+        "format": "WebP",
+        "quality": 82,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "air-jordan-1",
+      "name": "Air Jordan 1",
+      "imagePath": "images/products/air-jordan-1.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Air_Jordan_I.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Nike_Air_Jordan_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Nike_Air_Jordan_I.jpg/960px-Nike_Air_Jordan_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Osyffar",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "processing": {
+        "orientationCorrected": true,
+        "fit": "contain",
+        "canvasSize": [
+          800,
+          1000
+        ],
+        "background": "#f4f4f4",
+        "format": "WebP",
+        "quality": 82,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "nike-colab-aw77-hoodie",
+      "name": "Nike Colab AW77 Hoodie",
+      "imagePath": "images/products/nike-colab-aw77-hoodie.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Colab_(France-So_Me)_AW77_Men%27s_Hoodie.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Nike_Colab_%28France-So_Me%29_AW77_Men%27s_Hoodie.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Nike_Colab_%28France-So_Me%29_AW77_Men%27s_Hoodie.JPG/960px-Nike_Colab_%28France-So_Me%29_AW77_Men%27s_Hoodie.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "BrokenSphere",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "processing": {
+        "orientationCorrected": true,
+        "fit": "contain",
+        "canvasSize": [
+          800,
+          1000
+        ],
+        "background": "#f4f4f4",
+        "format": "WebP",
+        "quality": 82,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "nike-reversible-jacket",
+      "name": "Nike Reversible Jacket",
+      "imagePath": "images/products/nike-reversible-jacket.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Zwarte_jas,_merk_Nike,_ritssluiting,_omkeerbaar,_objectnr_86521(1).JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Zwarte_jas%2C_merk_Nike%2C_ritssluiting%2C_omkeerbaar%2C_objectnr_86521%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Zwarte_jas%2C_merk_Nike%2C_ritssluiting%2C_omkeerbaar%2C_objectnr_86521%281%29.JPG/960px-Zwarte_jas%2C_merk_Nike%2C_ritssluiting%2C_omkeerbaar%2C_objectnr_86521%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Nike",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "processing": {
+        "orientationCorrected": true,
+        "fit": "contain",
+        "canvasSize": [
+          800,
+          1000
+        ],
+        "background": "#f4f4f4",
+        "format": "WebP",
+        "quality": 82,
+        "exifRemoved": true
+      }
+    },
+    {
+      "id": "nike-sportswear-cap",
+      "name": "Nike Sportswear Cap",
+      "imagePath": "images/products/nike-sportswear-cap.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pet,_merk_Nike,_geheel_wit_met_zilverkleurig_Nike_logo,_objectnr_87415-1.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Pet%2C_merk_Nike%2C_geheel_wit_met_zilverkleurig_Nike_logo%2C_objectnr_87415-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pet%2C_merk_Nike%2C_geheel_wit_met_zilverkleurig_Nike_logo%2C_objectnr_87415-1.JPG/960px-Pet%2C_merk_Nike%2C_geheel_wit_met_zilverkleurig_Nike_logo%2C_objectnr_87415-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Nike",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "reusedFrom": "images/interests/nike-sportswear.webp",
+      "processing": {
+        "orientationCorrected": true,
+        "fit": "contain",
+        "canvasSize": [
+          800,
+          1000
+        ],
+        "background": "#f4f4f4",
+        "format": "WebP",
+        "quality": 82,
+        "exifRemoved": true,
+        "sourceResolution": [
+          512,
+          512
+        ]
+      }
+    },
+    {
+      "id": "nike-air-max-90",
+      "name": "Nike Air Max 90",
+      "imagePath": "images/shop/women/featured/nike-air.webp",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Nike_Air_Max_90.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Nike_Air_Max_90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nike_Air_Max_90.jpg/1920px-Nike_Air_Max_90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "author": "Mfagoaguna1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "reusedFrom": "images/shop/women/featured/nike-air.webp",
+      "processing": {
+        "reusedWithoutModification": true
+      }
+    }
+  ]
+}

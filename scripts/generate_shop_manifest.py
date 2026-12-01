@@ -75,8 +75,11 @@ def main() -> int:
                     raise ValueError(f"Missing Shop image: {path_value}")
                 if path_value is None:
                     LOG.warning("Missing licensed image: %s", key)
-                items.append({"id": item["id"], "title": item["title"],
-                              "imagePath": path_value, "position": item["position"]})
+                generated_item = {"id": item["id"], "title": item["title"],
+                                  "imagePath": path_value, "position": item["position"]}
+                if "catalogPath" in item:
+                    generated_item["catalogPath"] = item["catalogPath"]
+                items.append(generated_item)
             sections.append({"id": section["id"], "title": section["title"],
                              "type": section["type"], "position": section["position"],
                              "items": items})

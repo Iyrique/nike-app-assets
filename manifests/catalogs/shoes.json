@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "id": "men-shoes",
+  "title": "Shoes",
+  "defaultCategory": "all",
+  "categories": [
+    { "id": "all", "name": "All", "position": 0 },
+    { "id": "lifestyle", "name": "Lifestyle", "position": 1 },
+    { "id": "running", "name": "Running", "position": 2 },
+    { "id": "training", "name": "Training", "position": 3 },
+    { "id": "basketball", "name": "Basketball", "position": 4 }
+  ],
+  "products": [
+    {
+      "id": "nike-air-max-90",
+      "name": "Nike Air Max 90",
+      "description": "Men's lifestyle shoes",
+      "categoryIds": ["lifestyle"],
+      "imagePath": "images/shop/women/featured/nike-air.webp",
+      "price": 130,
+      "currency": "USD",
+      "colorsCount": 3,
+      "inStock": true,
+      "position": 0
+    },
+    {
+      "id": "nike-air-force-1-07-lv8",
+      "name": "Nike Air Force 1 '07 LV8",
+      "description": "Men's lifestyle shoes",
+      "categoryIds": ["lifestyle"],
+      "imagePath": "images/products/nike-air-force-1-07-lv8.webp",
+      "price": 135,
+      "currency": "USD",
+      "colorsCount": 3,
+      "inStock": true,
+      "position": 1
+    },
+    {
+      "id": "nike-zoom-pegasus-38",
+      "name": "Nike Zoom Pegasus 38",
+      "description": "Road running shoes",
+      "categoryIds": ["running"],
+      "imagePath": "images/products/nike-zoom-pegasus-38.webp",
+      "price": 120,
+      "currency": "USD",
+      "colorsCount": 2,
+      "inStock": true,
+      "position": 2
+    },
+    {
+      "id": "nike-dunk-low",
+      "name": "Nike Dunk Low",
+      "description": "Low-top lifestyle shoes",
+      "categoryIds": ["lifestyle"],
+      "imagePath": "images/products/nike-dunk-low.webp",
+      "price": 115,
+      "currency": "USD",
+      "colorsCount": 4,
+      "inStock": true,
+      "position": 3
+    },
+    {
+      "id": "nike-metcon-5",
+      "name": "Nike Metcon 5",
+      "description": "Gym training shoes",
+      "categoryIds": ["training"],
+      "imagePath": "images/products/nike-metcon-5.webp",
+      "price": 130,
+      "currency": "USD",
+      "colorsCount": 2,
+      "inStock": true,
+      "position": 4
+    },
+    {
+      "id": "air-jordan-1",
+      "name": "Air Jordan 1",
+      "description": "High-top basketball shoes",
+      "categoryIds": ["basketball", "lifestyle"],
+      "imagePath": "images/products/air-jordan-1.webp",
+      "price": 180,
+      "currency": "USD",
+      "colorsCount": 3,
+      "inStock": true,
+      "position": 5
+    }
+  ]
+}

@@ -15,6 +15,7 @@ from common import (
     hash_distance, perceptual_hash, read_json, sha256,
 )
 from validate_shop import validate_shop
+from validate_catalogs import validate_catalogs
 
 LOG = logging.getLogger("validate_assets")
 REQUIRED_SOURCE_FIELDS = ("id", "source", "sourcePage", "author", "license", "licenseUrl", "originalUrl", "downloadUrl", "category")
@@ -326,6 +327,8 @@ def main() -> int:
         shop_errors, shop_warnings, shop_counts = validate_shop()
         errors.extend(shop_errors)
         warnings.extend(shop_warnings)
+        catalog_errors, catalog_counts = validate_catalogs()
+        errors.extend(catalog_errors)
     except (OSError, ValueError, KeyError, TypeError) as exc:
         LOG.error("Validation could not complete: %s", exc)
         return 1
@@ -338,9 +341,12 @@ def main() -> int:
         return 1
     LOG.info(
         "Validation passed: 44 Personalization images, 18 Interests images, "
-        "%d Shop categories, %d sections, %d cards, %d banners (%d images)",
+        "%d Shop categories, %d sections, %d cards, %d banners (%d images), "
+        "%d product catalogs with %d entries (%d unique products, %d images)",
         shop_counts["categories"], shop_counts["sections"], shop_counts["cards"],
         shop_counts["banners"], shop_counts["images"],
+        catalog_counts["catalogs"], catalog_counts["products"],
+        catalog_counts["uniqueProducts"], catalog_counts["images"],
     )
     return 0
 

@@ -18,7 +18,8 @@
               "id": "best-sellers",
               "title": "Best Sellers",
               "imagePath": "images/shop/men/featured/best-sellers.webp",
-              "position": 0
+              "position": 0,
+              "catalogPath": "manifests/catalogs/best-sellers.json"
             },
             {
               "id": "nike-air",
@@ -62,7 +63,8 @@
               "id": "shoes",
               "title": "Shoes",
               "imagePath": "images/shop/men/banners/shoes.webp",
-              "position": 1
+              "position": 1,
+              "catalogPath": "manifests/catalogs/shoes.json"
             },
             {
               "id": "clothing",

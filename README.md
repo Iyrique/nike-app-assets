@@ -4,8 +4,8 @@ Remote media dataset for an educational UIKit + Storyboard Nike Clone. The
 `personalization` contains 44 sports photographs prepared as WebP files for a
 full-screen mosaic. `interests` contains 18 square photographs for the Interests
 Selection list. `shop` contains three data-driven tabs, 15 featured cards, and
-27 wide banners. Product and collection manifests remain empty for a later
-catalog stage.
+27 wide banners. The Men tab links to two six-item product catalogs. The legacy
+`products.json` and `collections.json` manifests remain empty.
 
 ## Contents
 
@@ -23,14 +23,25 @@ relative path, category, tile size, position, and true width-to-height ratio in
 `images/interests/`; `manifests/interests.json` lists their stable IDs, English
 names, relative `imagePath` values, and alphabetical `position` values from 0.
 `imagePath` may be `null` if a suitably licensed image is unavailable. The
-`products` and `collections` manifests use version `1` and empty `items`
-arrays for future datasets.
+legacy `products` and `collections` manifests use version `1` and empty `items`
+arrays.
 
 Shop photographs live under `images/shop/{category}/featured/` and
 `images/shop/{category}/banners/`. The Shop manifest and source catalog are
 `manifests/shop.json` and `metadata/shop_sources.json`; readable credits are in
-[`SHOP_ATTRIBUTION.md`](SHOP_ATTRIBUTION.md). Shop is a collection browser, not
-a product catalog: it has no prices, stock, sizes, or individual products.
+[`SHOP_ATTRIBUTION.md`](SHOP_ATTRIBUTION.md). Shop is a collection browser;
+its Men Best Sellers and Shoes items link to separate product catalogs.
+
+The catalogs are `manifests/catalogs/best-sellers.json` and
+`manifests/catalogs/shoes.json`. Each has a `version`, unique `id`, `title`,
+`defaultCategory`, ordered filter `categories`, and six ordered `products`.
+Product records have an ID, name, description, `categoryIds`, relative
+`imagePath`, USD price, color count, stock flag, and position. `all` is a
+virtual filter: show every product without listing `all` in `categoryIds`.
+Prices, color counts, stock flags, and the Best Sellers grouping are sample
+data for the educational app, not live Nike inventory or rankings. Product
+photo credits and licenses are in [`PRODUCT_ATTRIBUTION.md`](PRODUCT_ATTRIBUTION.md)
+and `metadata/product_sources.json`.
 
 ## Use from UIKit
 
@@ -41,6 +52,8 @@ The repository uses the `master` branch. After publishing changes to
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/personalization.json
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/interests.json
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/shop.json
+https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/catalogs/best-sellers.json
+https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/manifests/catalogs/shoes.json
 https://raw.githubusercontent.com/Iyrique/nike-app-assets/master/images/interests/air-max.webp
 ```
 
@@ -148,9 +161,9 @@ Apply the circular image mask in UIKit; the WebP files are square and unmasked.
 an ordered `categories` array. Each category has an ID, display name,
 `position`, and ordered `sections`. A section has an ID, optional `title`,
 `type`, `position`, and ordered `items`. An item has a stable kebab-case ID,
-title, nullable relative `imagePath`, and position. The supported section types
-are `carousel` for horizontally scrolling featured cards and `banners` for a
-vertical list of wide photographs. The current categories are Men, Women, and
+title, nullable relative `imagePath`, position, and optional `catalogPath`.
+The supported section types are `carousel` for horizontally scrolling featured
+cards and `banners` for a vertical list of wide photographs. The current categories are Men, Women, and
 Kids; both their order and labels come from JSON. The app should sort by
 `position` at every level and use `defaultCategory` to select the initial tab.
 
@@ -194,6 +207,7 @@ struct ShopItem: Codable {
     let title: String
     let imagePath: String?
     let position: Int
+    let catalogPath: String?
 }
 ```
 
@@ -201,6 +215,10 @@ Render the categories and sections by iterating the decoded arrays. Dispatch
 on `section.type` (`carousel` or `banners`) and handle an unknown type as an
 unsupported section. Adding a category, section, or item to the JSON then
 needs no new hard-coded category branch in the app.
+
+For an item with `catalogPath`, append that relative path to the same base URL
+and decode the catalog manifest separately. Older decoders without this optional
+field continue to decode `shop.json` because its existing fields are unchanged.
 
 ## Photo sources and licenses
 
@@ -278,6 +296,9 @@ visually similar images using a 64-bit difference hash. It validates
 Personalization, Interests, and Shop in one run and warns for any null
 `imagePath` in Interests or Shop. The Shop checks also require all 42 planned
 items, valid section types, a valid default category, and exact image ratios.
+The catalog checks verify both Men `catalogPath` links, six products per catalog,
+unique IDs, virtual `all` filters, category membership, product fields, WebP
+files, shared product consistency, and photo source credits.
 
 To add a Shop category, add an ordered category and its sections/items to the
 `categories` array in `metadata/shop_sources.json`, then add one source record
@@ -286,8 +307,9 @@ within each parent, set sequential positions from zero, and supply a Commons
 file page, author, verifiable license, original and rendition URLs, dimensions,
 representation note, and crop parameters. The same procedure adds a card to
 `featured` (`carousel`) or a banner to `collections` (`banners`). Additional
-sections may use either supported type. If no permissible photograph is
-available, omit its source record and the generator will emit
+sections may use either supported type. Optional `catalogPath` values belong in
+the corresponding source item so regeneration preserves them. If no permissible
+photograph is available, omit its source record and the generator will emit
 `imagePath: null` with a warning. Run the three Shop scripts above and then
 the validator. Existing outputs are reused. When replacing an existing item's
 source, remove its processed WebP first; a changed download URL then receives

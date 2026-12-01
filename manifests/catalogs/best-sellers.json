@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "id": "men-best-sellers",
+  "title": "Best Sellers",
+  "defaultCategory": "all",
+  "categories": [
+    { "id": "all", "name": "All", "position": 0 },
+    { "id": "clothing", "name": "Clothing", "position": 1 },
+    { "id": "shoes", "name": "Shoes", "position": 2 },
+    { "id": "accessories", "name": "Accessories", "position": 3 }
+  ],
+  "products": [
+    {
+      "id": "nike-air-force-1-07-lv8",
+      "name": "Nike Air Force 1 '07 LV8",
+      "description": "Men's lifestyle shoes",
+      "categoryIds": ["shoes"],
+      "imagePath": "images/products/nike-air-force-1-07-lv8.webp",
+      "price": 135,
+      "currency": "USD",
+      "colorsCount": 3,
+      "inStock": true,
+      "position": 0
+    },
+    {
+      "id": "nike-dunk-low",
+      "name": "Nike Dunk Low",
+      "description": "Low-top lifestyle shoes",
+      "categoryIds": ["shoes"],
+      "imagePath": "images/products/nike-dunk-low.webp",
+      "price": 115,
+      "currency": "USD",
+      "colorsCount": 4,
+      "inStock": true,
+      "position": 1
+    },
+    {
+      "id": "nike-air-max-90",
+      "name": "Nike Air Max 90",
+      "description": "Men's lifestyle shoes",
+      "categoryIds": ["shoes"],
+      "imagePath": "images/shop/women/featured/nike-air.webp",
+      "price": 130,
+      "currency": "USD",
+      "colorsCount": 3,
+      "inStock": true,
+      "position": 2
+    },
+    {
+      "id": "nike-colab-aw77-hoodie",
+      "name": "Nike Colab AW77 Hoodie",
+      "description": "Men's zip hoodie",
+      "categoryIds": ["clothing"],
+      "imagePath": "images/products/nike-colab-aw77-hoodie.webp",
+      "price": 85,
+      "currency": "USD",
+      "colorsCount": 1,
+      "inStock": false,
+      "position": 3
+    },
+    {
+      "id": "nike-reversible-jacket",
+      "name": "Nike Reversible Jacket",
+      "description": "Men's reversible zip jacket",
+      "categoryIds": ["clothing"],
+      "imagePath": "images/products/nike-reversible-jacket.webp",
+      "price": 120,
+      "currency": "USD",
+      "colorsCount": 1,
+      "inStock": false,
+      "position": 4
+    },
+    {
+      "id": "nike-sportswear-cap",
+      "name": "Nike Sportswear Cap",
+      "description": "Unisex baseball cap",
+      "categoryIds": ["accessories"],
+      "imagePath": "images/products/nike-sportswear-cap.webp",
+      "price": 28,
+      "currency": "USD",
+      "colorsCount": 2,
+      "inStock": true,
+      "position": 5
+    }
+  ]
+}
