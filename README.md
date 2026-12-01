@@ -43,9 +43,10 @@ educational app, not live Nike inventory or rankings. Color counts for products
 without details are also samples. A product with `detailsPath` has a detail
 manifest under `manifests/products/`; its `colorsCount` equals the number of
 prepared variants. The Air Max 90 is currently the only detailed product,
-linked from both catalogs. Its Black and Infrared variants have one licensed
-photograph each. The Black image comes from the same source as the existing
-Shop image, but is reframed so the entire shoe is visible.
+linked from both catalogs. Black has two gallery frames from one licensed
+photograph: a full-shoe product WebP and an existing, more tightly cropped Shop
+WebP. The second frame demonstrates gallery paging without adding a duplicate
+file. Infrared has one separate licensed photograph.
 Product photo credits and licenses are in
 [`PRODUCT_ATTRIBUTION.md`](PRODUCT_ATTRIBUTION.md) and
 `metadata/product_sources.json`.
